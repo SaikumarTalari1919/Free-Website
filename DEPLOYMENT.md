@@ -31,7 +31,7 @@ The base path is controlled from a single value (`VITE_BASE_PATH`):
 - Custom domain (`https://example.com/`):
   1. Add a `CNAME` file in `public/CNAME` containing your domain name.
   2. Update `VITE_BASE_PATH: /` and `VITE_SITE_URL: https://example.com` in `.github/workflows/deploy.yml`.
-  3. Update `siteUrl` in `src/config/site.ts`, `public/sitemap.xml`, `public/robots.txt`, and `index.html`.
+  3. Update `siteUrl` in `src/config/site.ts` and `index.html`.
   4. Configure DNS A/CNAME records pointing to GitHub Pages.
 
 ## 3. Updating for Future FreeTextToSpeech Releases
@@ -39,3 +39,9 @@ The base path is controlled from a single value (`VITE_BASE_PATH`):
 1. Download cards automatically check `https://api.github.com/repos/SaikumarTalari1919/FreeTextToSpeech/releases/latest` and display the newest stable Windows release.
 2. To update the static fallback version/checksums, edit `src/config/site.ts` and `src/data/releases.ts`.
 3. To add future products (e.g., when FreePlayer ships), edit `src/data/products.ts`.
+
+## Search visibility
+
+The production build pre-renders each public route with React. It checks the page title, heading, canonical link, social metadata and route coverage before deployment. Add new routes to both the client router and the pages map in scripts/postbuild.mjs. The build generates sitemap.xml and a plain-text sitemap.txt from the same pages. The legacy overview URL is excluded.
+
+Use the URL-prefix property for the exact GitHub Pages project path. The project’s robots.txt is below the host root, so submit the sitemap directly in Search Console. A successful submission and a successful fetch are separate statuses. Check the discovered page count and last read date before reporting success.

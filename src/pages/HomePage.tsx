@@ -46,7 +46,7 @@ export const HomePage: React.FC = () => {
       {
         '@context': 'https://schema.org',
         '@type': 'WebSite',
-        name: 'FREE',
+        name: 'FreeTextToSpeech',
         url: `${SITE_CONFIG.siteUrl}/`,
         description: SITE_CONFIG.tagline,
       },
@@ -77,8 +77,8 @@ export const HomePage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="FREE — FreeTextToSpeech | Free, Open-Source Local AI Voice Studio for Windows"
-        description="Generate AI voice-overs, direct individual lines and create expressive dialogue locally on your Windows PC. Free, open source (MIT), no subscription or API key required."
+        title="FreeTextToSpeech – Free Text to Speech Online and for Windows"
+        description="Listen to text in your browser without signing up. Generate AI voice-overs locally with Kokoro, export WAV audio or edit dialogue in the free Windows app."
         path="/"
         structuredData={structuredData}
       />
@@ -99,7 +99,7 @@ export const HomePage: React.FC = () => {
                 className="inline-flex items-center gap-2 rounded-full border border-accent-purple/35 bg-bg-elevated/85 px-4 py-1.5 font-mono text-xs text-ink-primary transition-colors hover:border-accent-cyan/50"
               >
                 <span className="h-2 w-2 rounded-full bg-accent-success" />
-                FreeTextToSpeech 1.4 is here
+                FreeTextToSpeech 1.4.1
                 <ArrowRight className="h-3.5 w-3.5 text-accent-violet" />
               </Link>
             </motion.div>
@@ -110,11 +110,9 @@ export const HomePage: React.FC = () => {
               transition={{ duration: 0.42, ease: [0.22, 1, 0.36, 1] }}
               className="mt-7 font-display text-4xl font-bold leading-[1.06] tracking-[-0.035em] text-ink-primary sm:text-6xl lg:text-[68px]"
             >
-              Your voice studio.
+              Free text to speech
               <br />
-              Your computer.
-              <br />
-              <span className="text-accent-violet">Your control.</span>
+              <span className="text-accent-violet">online and on Windows</span>
             </motion.h1>
 
             <motion.p
@@ -123,8 +121,8 @@ export const HomePage: React.FC = () => {
               transition={{ duration: 0.4, delay: 0.05 }}
               className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-ink-secondary sm:text-lg"
             >
-              Generate AI voice-overs, direct individual lines and create expressive dialogue directly on your Windows
-              PC. No subscription or API key required for local narration.
+              Listen instantly with your device’s voices, or use Kokoro in your browser to create a WAV file.
+              For longer scripts, the free Windows app lets you edit one speaker’s line at a time.
             </motion.p>
 
             {/* Primary & Secondary CTAs (online studio prioritized on mobile) */}
@@ -173,7 +171,7 @@ export const HomePage: React.FC = () => {
               <span className="hidden text-line-strong sm:inline">•</span>
               <span>Local voice generation</span>
               <span className="hidden text-line-strong sm:inline">•</span>
-              <span>28 starter voices</span>
+              <span>28 Windows starter voices</span>
               <span className="hidden text-line-strong sm:inline">•</span>
               <span>18 emotion profiles</span>
             </motion.div>
@@ -208,7 +206,7 @@ export const HomePage: React.FC = () => {
                   alt="FreeTextToSpeech desktop interface showing The Empty Chair two-speaker dialogue with Bella set to Crying, Michael set to Arrogant, 18 emotion controls, and individual WAV/MP3 export buttons"
                   className="block h-auto w-full"
                   loading="eager"
-                  fetchPriority="high"
+                  {...{ fetchpriority: 'high' }}
                   width="1440"
                   height="900"
                 />

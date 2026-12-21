@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import React, { useEffect, useState } from 'react';
 import { Monitor, Moon, Sparkles, Sun, Volume2 } from 'lucide-react';
 import { SeoHead } from '../components/SeoHead';
@@ -8,6 +9,16 @@ import { AiVoiceStudioPanel } from '../components/AiVoiceStudioPanel';
 import { DesktopStudioPanel } from '../components/DesktopStudioPanel';
 import { detectDeviceCapabilities, type DeviceCapabilities } from '../utils/deviceCapabilities';
 import { observeView, trackEvent } from '../utils/analytics';
+
+const webSchema = [{
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'FreeTextToSpeech Web',
+  applicationCategory: 'MultimediaApplication',
+  operatingSystem: 'Any',
+  browserRequirements: 'JavaScript and Web Speech API or WebAssembly on a compatible device',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+}];
 
 type StudioMode = 'instant' | 'ai' | 'desktop';
 
@@ -42,8 +53,9 @@ export const StudioPage: React.FC = () => {
   return (
     <div className={surfaceClass}>
       <SeoHead
-        title="FreeTextToSpeech Web — Free Online Local AI Voice Generator"
-        description="Generate free AI voice-overs directly in your browser on Android, iPhone, Mac, Windows, Linux, or ChromeOS. Use Instant Voice with zero download or local Kokoro-82M AI Voice with WAV export."
+        title="Free Text to Speech Online – AI Voice Generator | FreeTextToSpeech"
+        description="Turn text into speech online without signing up. Preview device voices instantly or download Kokoro to make multi-speaker WAV files locally in your browser."
+        structuredData={webSchema}
         path="/studio"
       />
 
@@ -60,8 +72,7 @@ export const StudioPage: React.FC = () => {
                 </span>
               </div>
               <p className={`mt-1 text-xs sm:text-sm ${lightMode ? 'text-slate-600' : 'text-ink-secondary'}`}>
-                Browser-based voice generation on your device — works across Android, iPhone, Mac, Windows, Linux, and
-                Chromebooks where supported.
+                Free text to speech in your browser. Try a device voice now or choose AI Voice for WAV downloads.
               </p>
             </div>
           </div>
@@ -159,6 +170,18 @@ export const StudioPage: React.FC = () => {
             />
           )}
         </div>
+        <section aria-labelledby="voice-guide" className="mt-10 border-t border-line-subtle pt-6 text-sm leading-relaxed">
+          <h2 id="voice-guide" className="mb-4 font-display text-xl font-bold">How to turn text into speech online</h2>
+          <div className="grid gap-6 md:grid-cols-3">
+            <div><h3 className="mb-2 font-semibold">Listen without a model download</h3>
+              <p>Paste a sentence in Instant Voice, pick a device voice and press Speak now. No sign-up is required. Some voices use an online speech service. Instant Voice plays audio without saving a file.</p></div>
+            <div><h3 className="mb-2 font-semibold">Download a WAV file</h3>
+              <p>Choose AI Voice and start the Kokoro download. On a phone, try Low-Memory mode and a short paragraph first. Once ready, generate your line and choose Download WAV. Processing runs on your device.</p></div>
+            <div><h3 className="mb-2 font-semibold">Create a two-person voice-over</h3>
+              <p>In AI Voice, put each speaker’s lines in separate paragraphs. Assign a different voice to each person, then generate the full script. You can redo one line at a time.</p></div>
+          </div>
+          <p className="mt-5"><Link className="underline" to="/samples/">Hear voice samples</Link> or <Link className="underline" to="/download/">get the Windows editor for MP3 export</Link>.</p>
+        </section>
       </div>
     </div>
   );

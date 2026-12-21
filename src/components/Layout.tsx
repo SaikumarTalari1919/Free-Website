@@ -12,7 +12,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
 
   useEffect(() => observeView(() => {
     trackEvent('page_view', { page_path: pathname });
-    if (pathname === '/how-to-use') {
+    if (pathname.replace(/\/$/, '') === '/how-to-use') {
       trackEvent('documentation_opened', { page_path: pathname }, `doc_${pathname}`);
     }
   }), [pathname]);
@@ -36,7 +36,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
         <motion.main
           id="main-content"
           key={pathname}
-          initial={{ opacity: 0, y: 8 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}

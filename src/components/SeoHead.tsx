@@ -9,8 +9,8 @@ interface SeoHeadProps {
 }
 
 export const SeoHead: React.FC<SeoHeadProps> = ({ title, description, path = '/', structuredData }) => {
+  const fullTitle = /FreeTextToSpeech|FREE/.test(title) ? title : `${title} | FreeTextToSpeech`;
   useEffect(() => {
-    const fullTitle = title.includes('FREE') ? title : `${title} | FREE`;
     document.title = fullTitle;
 
     const cleanPath = path === '/' ? '/' : `${path.replace(/\/+$/, '')}/`;
@@ -59,7 +59,11 @@ export const SeoHead: React.FC<SeoHeadProps> = ({ title, description, path = '/'
         document.head.appendChild(script);
       });
     }
-  }, [title, description, path, structuredData]);
+  }, [fullTitle, description, path, structuredData]);
 
+  // The static build reads these values from the same component used on route changes.
+  if (import.meta.env.SSR) {
+    return <template data-page-meta={encodeURIComponent(JSON.stringify({ title: fullTitle, description, path, structuredData }))} />;
+  }
   return null;
 };
