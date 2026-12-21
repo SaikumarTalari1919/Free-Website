@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 48" fill="none">
+  <defs>
+    <linearGradient id="fgDark" x1="2" y1="2" x2="46" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8357FF" />
+      <stop offset="100%" stop-color="#42E8E0" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="12" fill="#101119" stroke="url(#fgDark)" stroke-width="1.6" />
+  <path d="M14 34V16.5C14 14.8431 15.3431 13.5 17 13.5H33" stroke="#F8F9FF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M14 23.5H27" stroke="url(#fgDark)" stroke-width="3.4" stroke-linecap="round" />
+  <rect x="24" y="28" width="3" height="7" rx="1.5" fill="#8357FF" />
+  <rect x="29.5" y="23.5" width="3" height="11.5" rx="1.5" fill="#A78BFA" />
+  <rect x="35" y="26.5" width="3" height="8.5" rx="1.5" fill="#42E8E0" />
+  <text x="60" y="33" fill="#F8F9FF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-weight="700" font-size="28" letter-spacing="0.14em">FREE</text>
+</svg>

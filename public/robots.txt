@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saikumartalari1919.github.io/Free-Website/sitemap.xml
