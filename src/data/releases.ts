@@ -10,8 +10,8 @@ export interface ReleaseEntry {
 
 export const RELEASE_HISTORY: ReleaseEntry[] = [
   {
-    version: '1.4.0',
-    tag: 'v1.4.0',
+    version: '1.4.1',
+    tag: 'v1.4.1',
     date: 'December 21, 2026',
     summary:
       'Guided Windows setup wizard, hardware detection, automatic speech tool installation, Home tutorial, and on-demand optional engine management.',
@@ -23,7 +23,7 @@ export const RELEASE_HISTORY: ReleaseEntry[] = [
       'New Chatterbox Nano installations are unavailable because the packaged Chatterbox version lacks Nano support.',
       'Added independent tests covering cancellation, failed environments, incomplete models, and first launch.',
     ],
-    releaseUrl: 'https://github.com/SaikumarTalari1919/VoxStudio/releases/tag/v1.4.0',
+    releaseUrl: 'https://github.com/SaikumarTalari1919/FreeTextToSpeech/releases/tag/v1.4.1',
   },
   {
     version: '1.3.0',
@@ -37,7 +37,7 @@ export const RELEASE_HISTORY: ReleaseEntry[] = [
       'Download individual paragraph WAV or MP3 clips directly from the editor.',
       'Generation History entries now expire after seven days while projects, voice samples, cached audio, and exports remain on disk.',
     ],
-    releaseUrl: 'https://github.com/SaikumarTalari1919/VoxStudio/releases/tag/v1.3.0',
+    releaseUrl: 'https://github.com/SaikumarTalari1919/FreeTextToSpeech/releases/tag/v1.3.0',
     sourceOnly: true,
   },
   {
@@ -50,7 +50,7 @@ export const RELEASE_HISTORY: ReleaseEntry[] = [
       'Optional ChatGPT mode in AI Voice Director using the official local Codex CLI session.',
       'Local MCP bridge exposing six tools to compatible Codex workflows on the same Windows PC.',
     ],
-    releaseUrl: 'https://github.com/SaikumarTalari1919/VoxStudio/releases',
+    releaseUrl: 'https://github.com/SaikumarTalari1919/FreeTextToSpeech/releases',
     sourceOnly: true,
   },
 ];

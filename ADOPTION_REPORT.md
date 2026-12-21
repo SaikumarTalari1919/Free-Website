@@ -1,4 +1,4 @@
-# VoxStudio Adoption Report (Template)
+# FreeTextToSpeech Adoption Report (Template)
 
 > **Instructions:** Publish only **manually reviewed, genuine** numbers exported from Google Analytics 4 (consent-granted users only) and public GitHub metrics. Replace `—` placeholders after collecting real data. Never fabricate or estimate active user counts from downloads or stars.
 

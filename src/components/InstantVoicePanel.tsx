@@ -20,7 +20,7 @@ export const InstantVoicePanel: React.FC<InstantVoicePanelProps> = ({
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [selectedVoiceUri, setSelectedVoiceUri] = useState('');
   const [text, setText] = useState(
-    'Welcome to VoxStudio Web. Type or paste any line here and tap Speak for instant playback using your device voice — no download required.'
+    'Welcome to FreeTextToSpeech Web. Type or paste any line here and tap Speak for instant playback using your device voice — no download required.'
   );
   const [rate, setRate] = useState(1.0);
   const [pitch, setPitch] = useState(1.0);
@@ -355,7 +355,7 @@ export const InstantVoicePanel: React.FC<InstantVoicePanelProps> = ({
           }`}
         >
           <p className="text-sm font-medium">
-            Want more expressive narration? Try our free AI voices or download VoxStudio Desktop for advanced voice
+            Want more expressive narration? Try our free AI voices or download FreeTextToSpeech Desktop for advanced voice
             controls.
           </p>
           <div className="flex shrink-0 flex-wrap gap-2">

@@ -12,8 +12,8 @@ export const OpenSourcePage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Open Source & Contributing — FREE & VoxStudio"
-        description="VoxStudio is independently developed under the MIT license. Explore live repository data, recent commits, contributors, and how to contribute on GitHub."
+        title="Open Source & Contributing — FREE & FreeTextToSpeech"
+        description="FreeTextToSpeech is independently developed under the MIT license. Explore live repository data, recent commits, contributors, and how to contribute on GitHub."
         path="/open-source"
       />
 
@@ -24,7 +24,7 @@ export const OpenSourcePage: React.FC = () => {
             Built in the open.
           </h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-secondary sm:text-lg">
-            VoxStudio’s original source code is publicly available under the MIT license. Statistics below come
+            FreeTextToSpeech’s original source code is publicly available under the MIT license. Statistics below come
             directly from the official public GitHub API when reachable—nothing is fabricated, and downloads or stars
             are never presented as active user counts.
           </p>

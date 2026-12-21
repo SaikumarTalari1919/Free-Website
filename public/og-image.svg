@@ -36,9 +36,9 @@
   </g>
   <!-- Badge -->
   <g transform="translate(88, 200)">
-    <rect width="230" height="36" rx="18" fill="#171824" stroke="#8357FF" stroke-opacity="0.45" />
+    <rect width="310" height="36" rx="18" fill="#171824" stroke="#8357FF" stroke-opacity="0.45" />
     <circle cx="22" cy="18" r="5" fill="#43E6A0" />
-    <text x="38" y="23" fill="#E4E7F5" font-family="JetBrains Mono, monospace" font-size="14">VoxStudio 1.4.0 · MIT</text>
+    <text x="38" y="23" fill="#E4E7F5" font-family="JetBrains Mono, monospace" font-size="14">FreeTextToSpeech 1.4.1 · MIT</text>
   </g>
   <!-- Headline -->
   <text x="88" y="316" fill="#F8F9FF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-weight="700" font-size="72" letter-spacing="-0.03em">Your voice studio.</text>

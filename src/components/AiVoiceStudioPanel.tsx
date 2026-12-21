@@ -120,7 +120,7 @@ export const AiVoiceStudioPanel: React.FC<AiVoiceStudioPanelProps> = ({ capabili
   const [paragraphs, setParagraphs] = useState<ParagraphItem[]>(() => [
     {
       id: makeId(),
-      text: 'Welcome to VoxStudio Web. This audio is synthesized directly on your device using Kokoro-82M — completely free and private.',
+      text: 'Welcome to FreeTextToSpeech Web. This audio is synthesized directly on your device using Kokoro-82M — completely free and private.',
       voiceId: 'af_heart',
       preset: 'neutral',
       status: 'idle',
@@ -576,7 +576,7 @@ export const AiVoiceStudioPanel: React.FC<AiVoiceStudioPanelProps> = ({ capabili
             await saveHistoryEntry({
               id: makeId(),
               createdAt: Date.now(),
-              title: working[0]?.text.slice(0, 48) || 'VoxStudio narration',
+              title: working[0]?.text.slice(0, 48) || 'FreeTextToSpeech narration',
               mode: 'ai',
               paragraphs: working.map((p) => ({
                 id: p.id,
@@ -1123,7 +1123,7 @@ export const AiVoiceStudioPanel: React.FC<AiVoiceStudioPanelProps> = ({ capabili
                     blob={p.wavBlob}
                     peaks={p.peaks}
                     durationSec={p.durationSec ?? 0}
-                    filename={`voxstudio-p${idx + 1}-${p.voiceId}.wav`}
+                    filename={`freetexttospeech-p${idx + 1}-${p.voiceId}.wav`}
                     title={`Paragraph ${idx + 1}`}
                     lightMode={lightMode}
                     canShare={Boolean(capabilities?.hasShareFiles)}
@@ -1216,8 +1216,8 @@ export const AiVoiceStudioPanel: React.FC<AiVoiceStudioPanelProps> = ({ capabili
             blob={mergedOutput.blob}
             peaks={mergedOutput.peaks}
             durationSec={mergedOutput.durationSec}
-            filename="voxstudio-narration.wav"
-            title="VoxStudio Complete Narration"
+            filename="freetexttospeech-narration.wav"
+            title="FreeTextToSpeech Complete Narration"
             lightMode={lightMode}
             canShare={Boolean(capabilities?.hasShareFiles)}
             onDownload={() =>
@@ -1238,7 +1238,7 @@ export const AiVoiceStudioPanel: React.FC<AiVoiceStudioPanelProps> = ({ capabili
             lightMode ? 'border-purple-200 bg-purple-50 text-slate-800' : 'border-accent-purple/35 bg-accent-purple/10 text-ink-primary'
           }`}
         >
-          <span>Enjoying VoxStudio? Support the open-source project on GitHub.</span>
+          <span>Enjoying FreeTextToSpeech? Support the open-source project on GitHub.</span>
           <div className="flex items-center gap-2">
             <a
               href={SITE_CONFIG.voxstudio.repoUrl}

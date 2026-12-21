@@ -6,8 +6,8 @@ export const PrivacyPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Privacy Policy — FREE & VoxStudio"
-        description="Learn how the FREE website and VoxStudio handle privacy: zero tracking cookies, local-only voice generation, and clear disclosure for optional cloud casting."
+        title="Privacy Policy — FREE & FreeTextToSpeech"
+        description="Learn how the FREE website and FreeTextToSpeech handle privacy: Optional usage analytics, local-only voice generation, and clear disclosure for optional cloud casting."
         path="/privacy"
       />
 
@@ -21,21 +21,21 @@ export const PrivacyPage: React.FC = () => {
             Privacy policy.
           </h1>
           <p className="mt-3 text-base text-ink-secondary">
-            Plain-English explanation of what this website and VoxStudio do—and do not—access.
+            Plain-English explanation of what this website and FreeTextToSpeech do—and do not—access.
           </p>
         </div>
       </section>
 
       <section className="container-page max-w-3xl pb-20">
         <div className="surface-panel prose-dark border-line-strong p-7 sm:p-10">
-          <h2>1. This website & VoxStudio Web</h2>
+          <h2>1. This website & FreeTextToSpeech Web</h2>
           <p>
             This static website has no backend, no user accounts, no API keys, no external database, and no advertising
             trackers.
           </p>
           <ul>
             <li>
-              <strong>On-device AI inference:</strong> In VoxStudio Web’s <strong>AI Voice</strong> mode, Kokoro-82M
+              <strong>On-device AI inference:</strong> In FreeTextToSpeech Web’s <strong>AI Voice</strong> mode, Kokoro-82M
               runs directly inside your browser via WebGPU or WebAssembly. Your scripts and generated WAV audio never
               leave your device.
             </li>
@@ -59,7 +59,7 @@ export const PrivacyPage: React.FC = () => {
             </li>
           </ul>
 
-          <h2>2. VoxStudio desktop app — local narration</h2>
+          <h2>2. FreeTextToSpeech desktop app — local narration</h2>
           <p>
             After the initial consented setup downloads speech tools and models, local voice generation runs directly
             on your Windows PC:
@@ -77,10 +77,10 @@ export const PrivacyPage: React.FC = () => {
             </li>
           </ul>
 
-          <h2>3. Optional cloud casting inside VoxStudio</h2>
+          <h2>3. Optional cloud casting inside FreeTextToSpeech</h2>
           <p>
             If you explicitly choose optional <strong>ChatGPT</strong> mode (via local Codex CLI sign-in) or{' '}
-            <strong>API key</strong> mode inside <strong>AI Voice Director</strong>, VoxStudio sends your brief,
+            <strong>API key</strong> mode inside <strong>AI Voice Director</strong>, FreeTextToSpeech sends your brief,
             script, timing, installed preset descriptions, and any sampled video stills you choose to include.
           </p>
           <ul>

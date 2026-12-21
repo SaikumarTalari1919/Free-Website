@@ -1,6 +1,6 @@
 # Third-Party Notices & Model Licenses
 
-Original website and VoxStudio Web source code is licensed under the **MIT License**. Third-party packages, fonts, and models retain their own upstream licenses:
+Original website and FreeTextToSpeech Web source code is licensed under the **MIT License**. Third-party packages, fonts, and models retain their own upstream licenses:
 
 | Component | License | Source / Notes |
 | --- | --- | --- |

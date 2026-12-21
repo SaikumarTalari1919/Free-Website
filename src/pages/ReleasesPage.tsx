@@ -8,8 +8,8 @@ export const ReleasesPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Release History — VoxStudio Changelog"
-        description="Official VoxStudio release notes and changelog history from v1.2 through v1.4.0."
+        title="Release History — FreeTextToSpeech Changelog"
+        description="Official FreeTextToSpeech release notes and changelog history from v1.2 through v1.4.1."
         path="/releases"
       />
 
@@ -20,7 +20,7 @@ export const ReleasesPage: React.FC = () => {
             Release history.
           </h1>
           <p className="mt-4 text-base text-ink-secondary">
-            Verified milestones and release notes from the official VoxStudio GitHub repository.
+            Verified milestones and release notes from the official FreeTextToSpeech GitHub repository.
           </p>
         </div>
       </section>
@@ -52,7 +52,7 @@ export const ReleasesPage: React.FC = () => {
                 <span className="font-mono text-xs text-ink-muted">{rel.date}</span>
               </div>
 
-              <h2 className="mt-4 font-display text-2xl font-bold text-ink-primary">VoxStudio {rel.version}</h2>
+              <h2 className="mt-4 font-display text-2xl font-bold text-ink-primary">FreeTextToSpeech {rel.version}</h2>
               <p className="mt-2 text-sm leading-relaxed text-ink-secondary">{rel.summary}</p>
 
               <ul className="mt-5 space-y-2 text-sm text-ink-secondary">

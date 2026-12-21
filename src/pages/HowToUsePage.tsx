@@ -7,11 +7,11 @@ import { assetUrl } from '../config/site';
 import { GUIDE_ARTICLES } from '../data/articles';
 
 const SETUP_STEPS = [
-  { num: 1, title: 'Download VoxStudio', text: 'Grab the Windows Installer (recommended) or Portable edition from the Download page and verify its SHA-256 checksum.' },
-  { num: 2, title: 'Open the first-launch setup wizard', text: 'Launch VoxStudio. Packaged Windows builds need zero manual Python, Node, or FFmpeg installation.' },
+  { num: 1, title: 'Download FreeTextToSpeech', text: 'Grab the Windows Installer (recommended) or Portable edition from the Download page and verify its SHA-256 checksum.' },
+  { num: 2, title: 'Open the first-launch setup wizard', text: 'Launch FreeTextToSpeech. Packaged Windows builds need zero manual Python, Node, or FFmpeg installation.' },
   { num: 3, title: 'Review detected hardware', text: 'Check the displayed processor, graphics card (NVIDIA or CPU), memory, and available disk space.' },
   { num: 4, title: 'Click Install speech tools and Kokoro', text: 'Consent to downloading uv, Python, FFmpeg, language data, audio libraries, and the Kokoro-82M starter model.' },
-  { num: 5, title: 'Wait for the automatic setup to complete', text: 'Keep VoxStudio open and connected while it prepares the private environment and verifies all 28 English voices.' },
+  { num: 5, title: 'Wait for the automatic setup to complete', text: 'Keep FreeTextToSpeech open and connected while it prepares the private environment and verifies all 28 English voices.' },
   { num: 6, title: 'Open the studio', text: 'Once ready, select Open studio to enter the Home screen with the model guide and starter example.' },
   { num: 7, title: 'Create a script or try the example', text: 'Click New Narration Script to paste your own text, or Try the script to load "The Empty Chair" dialogue.' },
   { num: 8, title: 'Choose a voice and emotion', text: 'Pick a speaker and one of 18 emotion profiles beside each paragraph number. Blank lines separate paragraphs.' },
@@ -63,8 +63,8 @@ export const HowToUsePage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="How to Use VoxStudio — Step-by-Step Setup & Tutorials"
-        description="Learn how to install VoxStudio on Windows, generate AI voice-overs offline, direct multi-speaker dialogue, export WAV/MP3, and troubleshoot common setup questions."
+        title="How to Use FreeTextToSpeech — Step-by-Step Setup & Tutorials"
+        description="Learn how to install FreeTextToSpeech on Windows, generate AI voice-overs offline, direct multi-speaker dialogue, export WAV/MP3, and troubleshoot common setup questions."
         path="/how-to-use"
       />
 
@@ -72,11 +72,11 @@ export const HowToUsePage: React.FC = () => {
         <div className="container-page max-w-4xl text-center">
           <span className="eyebrow">Beginner Guide</span>
           <h1 className="mt-3 font-display text-4xl font-bold tracking-tight text-ink-primary sm:text-5xl">
-            How to use VoxStudio.
+            How to use FreeTextToSpeech.
           </h1>
           <p className="mt-4 text-base leading-relaxed text-ink-secondary sm:text-lg">
             From your first Windows download to exporting finished multi-speaker narration—every step with real
-            screenshots from VoxStudio 1.4.
+            screenshots from FreeTextToSpeech 1.4.
           </p>
         </div>
       </section>
@@ -208,7 +208,7 @@ export const HowToUsePage: React.FC = () => {
               </div>
               <div className="mt-8 border-t border-line-subtle pt-5">
                 <Link to="/download" className="btn-primary !py-2.5 text-sm">
-                  Download VoxStudio 1.4.0
+                  Download FreeTextToSpeech 1.4.1
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>

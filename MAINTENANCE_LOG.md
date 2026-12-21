@@ -1,4 +1,4 @@
-# Maintenance Log — Free-Website & VoxStudio Web
+# Maintenance Log — Free-Website & FreeTextToSpeech Web
 
 ## 2026-12-21 — Production Readiness Audit & Upgrade
 
@@ -11,12 +11,12 @@
 - Fixed `AiVoiceStudioPanel` React hook ref warning (`hasCachedModelRef`).
 - Created `OPEN_SOURCE_IMPACT.md`, `MAINTENANCE_LOG.md`, and `TEST_REPORT.md`.
 
-## 2026-12-21 — VoxStudio Web Launch Implementation
+## 2026-12-21 — FreeTextToSpeech Web Launch Implementation
 
 - Built `/studio` three-mode web studio (`Instant Voice`, `AI Voice` using `kokoro-js@1.2.1` + `onnx-community/Kokoro-82M-v1.0-ONNX` in an ES Web Worker, `Desktop Studio`).
-- Added PWA manifest, official PNG icons, service worker offline shell, and `Install VoxStudio` modal (Android, iOS/iPad, Mac Safari Add to Dock).
+- Added PWA manifest, official PNG icons, service worker offline shell, and `Install FreeTextToSpeech` modal (Android, iOS/iPad, Mac Safari Add to Dock).
 - Verified real in-browser Kokoro-82M WASM q8 download (~88 MB) and non-silent WAV synthesis.
 
-## 2026-12-21 — Initial FREE Website & VoxStudio Launch Site
+## 2026-12-21 — Initial FREE Website & FreeTextToSpeech Launch Site
 
-- Built 13 static routes, self-hosted fonts (`@fontsource`), original FREE SVG branding, 1200×630 OG image, genuine VoxStudio screenshots, release demo video, and 18 generated Kokoro-82M audio samples + `The Empty Chair` dialogue.
+- Built 13 static routes, self-hosted fonts (`@fontsource`), original FREE SVG branding, 1200×630 OG image, genuine FreeTextToSpeech screenshots, release demo video, and 18 generated Kokoro-82M audio samples + `The Empty Chair` dialogue.

@@ -34,8 +34,8 @@ The base path is controlled from a single value (`VITE_BASE_PATH`):
   3. Update `siteUrl` in `src/config/site.ts`, `public/sitemap.xml`, `public/robots.txt`, and `index.html`.
   4. Configure DNS A/CNAME records pointing to GitHub Pages.
 
-## 3. Updating for Future VoxStudio Releases
+## 3. Updating for Future FreeTextToSpeech Releases
 
-1. Download cards automatically check `https://api.github.com/repos/SaikumarTalari1919/VoxStudio/releases/latest` and display the newest stable Windows release.
+1. Download cards automatically check `https://api.github.com/repos/SaikumarTalari1919/FreeTextToSpeech/releases/latest` and display the newest stable Windows release.
 2. To update the static fallback version/checksums, edit `src/config/site.ts` and `src/data/releases.ts`.
 3. To add future products (e.g., when FreePlayer ships), edit `src/data/products.ts`.

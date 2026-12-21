@@ -50,10 +50,10 @@ export const CommunityFeedbackSection: React.FC<{ testimonials?: ApprovedTestimo
           <div className="lg:col-span-6">
             <span className="eyebrow">Early Community</span>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink-primary sm:text-4xl">
-              Help shape the future of VoxStudio.
+              Help shape the future of FreeTextToSpeech.
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-ink-secondary sm:text-base">
-              VoxStudio is an independent open-source release with no fabricated testimonials or artificial ratings. If
+              FreeTextToSpeech is an independent open-source release with no fabricated testimonials or artificial ratings. If
               you try it on your PC, real feedback—especially from CPU-only laptops or low-VRAM GPUs—directly guides
               upcoming updates.
             </p>
@@ -81,7 +81,7 @@ export const CommunityFeedbackSection: React.FC<{ testimonials?: ApprovedTestimo
               {
                 icon: MessageSquarePlus,
                 title: 'Share your project',
-                desc: 'Open an issue showing what you made with VoxStudio.',
+                desc: 'Open an issue showing what you made with FreeTextToSpeech.',
                 href: SITE_CONFIG.voxstudio.issuesUrl,
               },
             ].map((item) => {

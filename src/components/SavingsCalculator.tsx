@@ -56,7 +56,7 @@ export const SavingsCalculator: React.FC = () => {
             <thead>
               <tr className="border-b border-line-subtle font-mono text-[10px] uppercase tracking-wider text-ink-muted">
                 <th className="px-5 py-3">Aspect</th>
-                <th className="px-4 py-3 text-accent-cyan">VoxStudio (Local)</th>
+                <th className="px-4 py-3 text-accent-cyan">FreeTextToSpeech (Local)</th>
                 <th className="px-5 py-3">Typical Cloud Service</th>
               </tr>
             </thead>

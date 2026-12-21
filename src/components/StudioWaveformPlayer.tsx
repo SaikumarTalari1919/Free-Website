@@ -18,7 +18,7 @@ export const StudioWaveformPlayer: React.FC<StudioWaveformPlayerProps> = ({
   peaks,
   durationSec,
   filename,
-  title = 'VoxStudio narration',
+  title = 'FreeTextToSpeech narration',
   onDownload,
   lightMode = false,
   canShare = false,

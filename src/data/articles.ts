@@ -14,7 +14,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     slug: 'generate-ai-voice-overs-offline-windows',
     title: 'How to generate AI voice-overs offline on Windows',
     excerpt:
-      'A practical walkthrough for setting up VoxStudio 1.4, installing Kokoro-82M locally, and exporting broadcast-ready narration with no subscription.',
+      'A practical walkthrough for setting up FreeTextToSpeech 1.4, installing Kokoro-82M locally, and exporting broadcast-ready narration with no subscription.',
     readingTime: '4 min read',
     category: 'Beginner Guide',
     published: 'December 21, 2026',
@@ -23,14 +23,14 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       {
         heading: '1. Prepare your Windows 11 PC',
         paragraphs: [
-          'Download either the VoxStudio 1.4.0 Windows Installer (recommended) or the Portable edition from the official GitHub release. Before running the executable, verify its SHA-256 checksum against Windows-SHA256.txt on the release page, since independent releases are currently unsigned.',
-          'Make sure you have roughly 6 GB of free disk space for a CPU setup or around 12 GB for an NVIDIA GPU setup. First launch needs an internet connection so VoxStudio can fetch uv, Python, FFmpeg, language data, audio libraries, and the Kokoro-82M weights (~0.36 GB).',
+          'Download either the FreeTextToSpeech 1.4.1 Windows Installer (recommended) or the Portable edition from the official GitHub release. Before running the executable, verify its SHA-256 checksum against Windows-SHA256.txt on the release page, since independent releases are currently unsigned.',
+          'Make sure you have roughly 6 GB of free disk space for a CPU setup or around 12 GB for an NVIDIA GPU setup. First launch needs an internet connection so FreeTextToSpeech can fetch uv, Python, FFmpeg, language data, audio libraries, and the Kokoro-82M weights (~0.36 GB).',
         ],
       },
       {
         heading: '2. Run the guided first-launch setup',
         paragraphs: [
-          'Open VoxStudio and review the detected processor, graphics card, memory, and free storage. Click "Install speech tools and Kokoro" and keep the app open while it prepares a private Python environment and verifies all 28 English starter voices.',
+          'Open FreeTextToSpeech and review the detected processor, graphics card, memory, and free storage. Click "Install speech tools and Kokoro" and keep the app open while it prepares a private Python environment and verifies all 28 English starter voices.',
           'You never need to install Python, Node.js, or FFmpeg manually when using the packaged Windows build.',
         ],
       },
@@ -61,15 +61,15 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       {
         heading: 'Structure each speaker line as its own paragraph',
         paragraphs: [
-          'In VoxStudio Text to Speech, every line of dialogue belongs in its own paragraph separated by a blank line. Each paragraph row exposes an independent speaker selector, emotion selector, playback button, and WAV/MP3 download controls.',
+          'In FreeTextToSpeech Text to Speech, every line of dialogue belongs in its own paragraph separated by a blank line. Each paragraph row exposes an independent speaker selector, emotion selector, playback button, and WAV/MP3 download controls.',
           'In the built-in "The Empty Chair" demo, Paragraph 1 uses Bella with the Crying profile while Paragraph 2 uses Michael with the Arrogant profile.',
         ],
       },
       {
         heading: 'Understand automatic emotion adjustment',
         paragraphs: [
-          'When you pick an emotion beside a paragraph number, VoxStudio automatically applies compatible pacing, EQ, and engine parameters. Choosing the project default returns that paragraph to the global tone without touching any other lines.',
-          'If you install Chatterbox Turbo (350M) through Model Manager, VoxStudio can hand off expressive Kokoro lines (sad, angry, crying, arrogant, fearful, whispering) to Turbo using a synthetic preset reference. Without Turbo, local audio processing adjusts delivery. Keep expectations realistic: emotional nuance depends on the voice and engine, and Crying cannot guarantee audible sobs.',
+          'When you pick an emotion beside a paragraph number, FreeTextToSpeech automatically applies compatible pacing, EQ, and engine parameters. Choosing the project default returns that paragraph to the global tone without touching any other lines.',
+          'If you install Chatterbox Turbo (350M) through Model Manager, FreeTextToSpeech can hand off expressive Kokoro lines (sad, angry, crying, arrogant, fearful, whispering) to Turbo using a synthetic preset reference. Without Turbo, local audio processing adjusts delivery. Keep expectations realistic: emotional nuance depends on the voice and engine, and Crying cannot guarantee audible sobs.',
         ],
       },
       {
@@ -93,7 +93,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       {
         heading: 'Start with Kokoro-82M for everyday speed',
         paragraphs: [
-          'At roughly 0.36 GB of model weights, Kokoro-82M is the fastest and lightest option in VoxStudio. It ships with 28 English American and British starter voices, works on CPU-only PCs, and excels at 10-minute to 2-hour YouTube scripts and tutorials.',
+          'At roughly 0.36 GB of model weights, Kokoro-82M is the fastest and lightest option in FreeTextToSpeech. It ships with 28 English American and British starter voices, works on CPU-only PCs, and excels at 10-minute to 2-hour YouTube scripts and tutorials.',
           'On the development laptop (RTX 3050 6 GB), earlier tests measured Kokoro-82M at 30.6× real-time—roughly two minutes for a one-hour narration.',
         ],
       },

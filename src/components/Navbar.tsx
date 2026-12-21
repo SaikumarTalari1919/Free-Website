@@ -1,12 +1,12 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { ChevronDown, Download, Github, Menu, Star, X } from 'lucide-react';
-import { FreeLogo, VoxStudioMark } from './BrandMark';
+import { FreeLogo, FreeTextToSpeechMark } from './BrandMark';
 import { SITE_CONFIG } from '../config/site';
 import { useGitHubData } from '../context/GitHubContext';
 
 const NAV_LINKS = [
-  { label: 'VoxStudio', to: '/voxstudio' },
+  { label: 'FreeTextToSpeech', to: '/freetexttospeech' },
   { label: 'Voice Samples', to: '/samples' },
   { label: 'How to Use', to: '/how-to-use' },
   { label: 'Open Source', to: '/open-source' },
@@ -76,7 +76,7 @@ export const Navbar: React.FC = () => {
         </Link>
 
         {/* Center Desktop Links */}
-        <div className="hidden items-center gap-1 lg:flex">
+        <div className="hidden items-center gap-1 xl:flex">
           <div className="relative" ref={dropdownRef}>
             <button
               type="button"
@@ -100,15 +100,15 @@ export const Navbar: React.FC = () => {
               >
                 <Link
                   role="menuitem"
-                  to="/voxstudio"
+                  to="/freetexttospeech"
                   className="flex items-start gap-3 rounded-xl p-3 transition-colors hover:bg-white/5"
                 >
-                  <VoxStudioMark className="mt-0.5 h-9 w-9 shrink-0" />
+                  <FreeTextToSpeechMark className="mt-0.5 h-9 w-9 shrink-0" />
                   <div>
                     <div className="flex items-center gap-2 text-sm font-semibold text-ink-primary">
-                      VoxStudio
+                      FreeTextToSpeech
                       <span className="rounded-full bg-accent-success/15 px-2 py-0.5 font-mono text-[10px] text-accent-success">
-                        1.4.0
+                        1.4.1
                       </span>
                     </div>
                     <p className="mt-0.5 text-xs text-ink-secondary">
@@ -178,7 +178,7 @@ export const Navbar: React.FC = () => {
             target="_blank"
             rel="noopener noreferrer"
             className="hidden items-center gap-1.5 rounded-xl border border-line-subtle bg-bg-elevated/60 px-3 py-2 text-xs font-medium text-ink-secondary transition-colors hover:border-line-strong hover:text-ink-primary sm:inline-flex"
-            aria-label="VoxStudio on GitHub"
+            aria-label="FreeTextToSpeech on GitHub"
           >
             <Github className="h-4 w-4" />
             {repo && repo.stargazers_count >= 0 && (
@@ -196,7 +196,7 @@ export const Navbar: React.FC = () => {
           <button
             type="button"
             onClick={() => setMobileOpen((v) => !v)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-line-subtle bg-bg-elevated/70 text-ink-primary lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-line-subtle bg-bg-elevated/70 text-ink-primary xl:hidden"
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={mobileOpen}
           >
@@ -207,7 +207,7 @@ export const Navbar: React.FC = () => {
 
       {/* Mobile Menu */}
       {mobileOpen && (
-        <div className="border-t border-line-subtle bg-bg-secondary/98 px-5 pb-6 pt-3 backdrop-blur-xl lg:hidden">
+        <div className="border-t border-line-subtle bg-bg-secondary/98 px-5 pb-6 pt-3 backdrop-blur-xl xl:hidden">
           <div className="flex flex-col gap-1">
             <NavLink
               to="/products"

@@ -39,7 +39,7 @@ export const DIALOGUE_SAMPLE: AudioSampleClip = {
   duration: 16.87,
   audioUrl: 'media/samples/empty-chair.mp3',
   downloadUrl: 'media/samples/empty-chair.wav',
-  downloadFilename: 'VoxStudio-The-Empty-Chair.wav',
+  downloadFilename: 'FreeTextToSpeech-The-Empty-Chair.wav',
   note: 'Synthesized locally from Kokoro starter presets with Chatterbox Turbo. Bella sounds subdued; Michael starts with a chuckle. Choosing Crying does not guarantee audible sobs.',
   turns: [
     {
@@ -74,7 +74,7 @@ export const VOICE_SAMPLES: AudioSampleClip[] = [
     duration: 6.9,
     audioUrl: 'media/samples/voice-heart.mp3',
     downloadUrl: 'media/samples/voice-heart.mp3',
-    downloadFilename: 'VoxStudio-Heart-Neutral.mp3',
+    downloadFilename: 'FreeTextToSpeech-Heart-Neutral.mp3',
     note: 'Warm flagship American female narrator ideal for storytelling and long-form essays.',
   },
   {
@@ -91,7 +91,7 @@ export const VOICE_SAMPLES: AudioSampleClip[] = [
     duration: 7.16,
     audioUrl: 'media/samples/voice-bella.mp3',
     downloadUrl: 'media/samples/voice-bella.mp3',
-    downloadFilename: 'VoxStudio-Bella-Neutral.mp3',
+    downloadFilename: 'FreeTextToSpeech-Bella-Neutral.mp3',
     note: 'Expressive, clear American female voice suited for commentary and explainers.',
   },
   {
@@ -108,7 +108,7 @@ export const VOICE_SAMPLES: AudioSampleClip[] = [
     duration: 7.54,
     audioUrl: 'media/samples/voice-michael.mp3',
     downloadUrl: 'media/samples/voice-michael.mp3',
-    downloadFilename: 'VoxStudio-Michael-Neutral.mp3',
+    downloadFilename: 'FreeTextToSpeech-Michael-Neutral.mp3',
     note: 'Steady, authoritative American male host voice for documentaries.',
   },
   {
@@ -125,7 +125,7 @@ export const VOICE_SAMPLES: AudioSampleClip[] = [
     duration: 6.34,
     audioUrl: 'media/samples/voice-emma.mp3',
     downloadUrl: 'media/samples/voice-emma.mp3',
-    downloadFilename: 'VoxStudio-Emma-Neutral.mp3',
+    downloadFilename: 'FreeTextToSpeech-Emma-Neutral.mp3',
     note: 'Refined British female narrator with smooth pacing for history and culture essays.',
   },
   {
@@ -142,7 +142,7 @@ export const VOICE_SAMPLES: AudioSampleClip[] = [
     duration: 7.82,
     audioUrl: 'media/samples/voice-george.mp3',
     downloadUrl: 'media/samples/voice-george.mp3',
-    downloadFilename: 'VoxStudio-George-Neutral.mp3',
+    downloadFilename: 'FreeTextToSpeech-George-Neutral.mp3',
     note: 'Distinguished British male narrator suited for documentary deep dives.',
   },
   {
@@ -159,7 +159,7 @@ export const VOICE_SAMPLES: AudioSampleClip[] = [
     duration: 10.97,
     audioUrl: 'media/samples/voice-nicole.mp3',
     downloadUrl: 'media/samples/voice-nicole.mp3',
-    downloadFilename: 'VoxStudio-Nicole-Neutral.mp3',
+    downloadFilename: 'FreeTextToSpeech-Nicole-Neutral.mp3',
     note: 'Soft, intimate, measured cadence suited for mystery and late-night storytelling.',
   },
   {
@@ -176,7 +176,7 @@ export const VOICE_SAMPLES: AudioSampleClip[] = [
     duration: 6.72,
     audioUrl: 'media/samples/voice-sarah.mp3',
     downloadUrl: 'media/samples/voice-sarah.mp3',
-    downloadFilename: 'VoxStudio-Sarah-Neutral.mp3',
+    downloadFilename: 'FreeTextToSpeech-Sarah-Neutral.mp3',
     note: 'Friendly, neutral presenter voice for tutorials, briefs, and walkthroughs.',
   },
   {
@@ -193,7 +193,7 @@ export const VOICE_SAMPLES: AudioSampleClip[] = [
     duration: 6.51,
     audioUrl: 'media/samples/voice-daniel.mp3',
     downloadUrl: 'media/samples/voice-daniel.mp3',
-    downloadFilename: 'VoxStudio-Daniel-Neutral.mp3',
+    downloadFilename: 'FreeTextToSpeech-Daniel-Neutral.mp3',
     note: 'Composed British male tone suited for suspense and dramatic narration.',
   },
 ];
@@ -214,7 +214,7 @@ export const EMOTION_SAMPLES: AudioSampleClip[] = [
     duration: 2.14,
     audioUrl: 'media/samples/emotion-heart-neutral.mp3',
     downloadUrl: 'media/samples/emotion-heart-neutral.mp3',
-    downloadFilename: 'VoxStudio-Heart-Neutral.mp3',
+    downloadFilename: 'FreeTextToSpeech-Heart-Neutral.mp3',
     note: 'Baseline Kokoro-82M delivery with no DSP coloring.',
   },
   {
@@ -230,7 +230,7 @@ export const EMOTION_SAMPLES: AudioSampleClip[] = [
     duration: 2.04,
     audioUrl: 'media/samples/emotion-heart-happy.mp3',
     downloadUrl: 'media/samples/emotion-heart-happy.mp3',
-    downloadFilename: 'VoxStudio-Heart-Happy.mp3',
+    downloadFilename: 'FreeTextToSpeech-Heart-Happy.mp3',
     note: 'Slightly faster, brighter tone (+post DSP).',
   },
   {
@@ -246,7 +246,7 @@ export const EMOTION_SAMPLES: AudioSampleClip[] = [
     duration: 2.4,
     audioUrl: 'media/samples/emotion-heart-sad.mp3',
     downloadUrl: 'media/samples/emotion-heart-sad.mp3',
-    downloadFilename: 'VoxStudio-Heart-Sad.mp3',
+    downloadFilename: 'FreeTextToSpeech-Heart-Sad.mp3',
     note: 'Slower pacing, softer highs (+post DSP).',
   },
   {
@@ -262,7 +262,7 @@ export const EMOTION_SAMPLES: AudioSampleClip[] = [
     duration: 1.99,
     audioUrl: 'media/samples/emotion-heart-angry.mp3',
     downloadUrl: 'media/samples/emotion-heart-angry.mp3',
-    downloadFilename: 'VoxStudio-Heart-Angry.mp3',
+    downloadFilename: 'FreeTextToSpeech-Heart-Angry.mp3',
     note: 'Punchy presence and firmer dynamics (+post DSP).',
   },
   {
@@ -278,7 +278,7 @@ export const EMOTION_SAMPLES: AudioSampleClip[] = [
     duration: 1.92,
     audioUrl: 'media/samples/emotion-heart-excited.mp3',
     downloadUrl: 'media/samples/emotion-heart-excited.mp3',
-    downloadFilename: 'VoxStudio-Heart-Excited.mp3',
+    downloadFilename: 'FreeTextToSpeech-Heart-Excited.mp3',
     note: 'Energetic pace and lifted brightness (+post DSP).',
   },
   {
@@ -294,7 +294,7 @@ export const EMOTION_SAMPLES: AudioSampleClip[] = [
     duration: 2.54,
     audioUrl: 'media/samples/emotion-heart-crying.mp3',
     downloadUrl: 'media/samples/emotion-heart-crying.mp3',
-    downloadFilename: 'VoxStudio-Heart-Crying.mp3',
+    downloadFilename: 'FreeTextToSpeech-Heart-Crying.mp3',
     note: 'Uneven, soft and slow DSP profile. Does not guarantee audible sobs.',
   },
   {
@@ -310,7 +310,7 @@ export const EMOTION_SAMPLES: AudioSampleClip[] = [
     duration: 2.23,
     audioUrl: 'media/samples/emotion-heart-arrogant.mp3',
     downloadUrl: 'media/samples/emotion-heart-arrogant.mp3',
-    downloadFilename: 'VoxStudio-Heart-Arrogant.mp3',
+    downloadFilename: 'FreeTextToSpeech-Heart-Arrogant.mp3',
     note: 'Measured lower delivery with clear emphasis (+post DSP).',
   },
   {
@@ -326,7 +326,7 @@ export const EMOTION_SAMPLES: AudioSampleClip[] = [
     duration: 2.34,
     audioUrl: 'media/samples/emotion-heart-whispering.mp3',
     downloadUrl: 'media/samples/emotion-heart-whispering.mp3',
-    downloadFilename: 'VoxStudio-Heart-Whispering.mp3',
+    downloadFilename: 'FreeTextToSpeech-Heart-Whispering.mp3',
     note: 'Airy breath-focused EQ attenuation (+post DSP, not true vocal whisper).',
   },
   {
@@ -342,7 +342,7 @@ export const EMOTION_SAMPLES: AudioSampleClip[] = [
     duration: 2.22,
     audioUrl: 'media/samples/emotion-heart-documentary.mp3',
     downloadUrl: 'media/samples/emotion-heart-documentary.mp3',
-    downloadFilename: 'VoxStudio-Heart-Documentary.mp3',
+    downloadFilename: 'FreeTextToSpeech-Heart-Documentary.mp3',
     note: 'Clean broadcast narration curve (+post DSP).',
   },
   {
@@ -358,7 +358,7 @@ export const EMOTION_SAMPLES: AudioSampleClip[] = [
     duration: 2.32,
     audioUrl: 'media/samples/emotion-heart-cinematic.mp3',
     downloadUrl: 'media/samples/emotion-heart-cinematic.mp3',
-    downloadFilename: 'VoxStudio-Heart-Cinematic.mp3',
+    downloadFilename: 'FreeTextToSpeech-Heart-Cinematic.mp3',
     note: 'Trailer-style low-end warmth and broadcast compression (+post DSP).',
   },
 ];

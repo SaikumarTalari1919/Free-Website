@@ -1,8 +1,8 @@
-// VoxStudio Web Service Worker — Offline app shell & static asset cache.
+// FreeTextToSpeech Web Service Worker — Offline app shell & static asset cache.
 // Does NOT cache cross-origin Hugging Face model blobs here (those are cached
 // directly by Transformers.js / browser Cache Storage with explicit user control).
 
-const CACHE_VERSION = 'voxstudio-web-v2';
+const CACHE_VERSION = 'voxstudio-web-v3';
 const BASE_PATH = new URL(self.registration.scope).pathname.replace(/\/+$/, '');
 const SHELL_URLS = [
   `${BASE_PATH}/`,

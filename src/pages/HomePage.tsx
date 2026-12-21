@@ -53,7 +53,7 @@ export const HomePage: React.FC = () => {
       {
         '@context': 'https://schema.org',
         '@type': 'SoftwareApplication',
-        name: 'VoxStudio',
+        name: 'FreeTextToSpeech',
         applicationCategory: 'MultimediaApplication',
         operatingSystem: 'Windows 11 x64',
         softwareVersion: latestRelease.tag_name.replace(/^v/, ''),
@@ -77,7 +77,7 @@ export const HomePage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="FREE — VoxStudio | Free, Open-Source Local AI Voice Studio for Windows"
+        title="FREE — FreeTextToSpeech | Free, Open-Source Local AI Voice Studio for Windows"
         description="Generate AI voice-overs, direct individual lines and create expressive dialogue locally on your Windows PC. Free, open source (MIT), no subscription or API key required."
         path="/"
         structuredData={structuredData}
@@ -99,7 +99,7 @@ export const HomePage: React.FC = () => {
                 className="inline-flex items-center gap-2 rounded-full border border-accent-purple/35 bg-bg-elevated/85 px-4 py-1.5 font-mono text-xs text-ink-primary transition-colors hover:border-accent-cyan/50"
               >
                 <span className="h-2 w-2 rounded-full bg-accent-success" />
-                VoxStudio 1.4 is here
+                FreeTextToSpeech 1.4 is here
                 <ArrowRight className="h-3.5 w-3.5 text-accent-violet" />
               </Link>
             </motion.div>
@@ -195,7 +195,7 @@ export const HomePage: React.FC = () => {
                   <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
                 </div>
                 <span className="font-mono text-[11px] text-ink-muted">
-                  VoxStudio 1.4.0 — The Empty Chair (Windows 11 x64)
+                  FreeTextToSpeech 1.4.1 — The Empty Chair (Windows 11 x64)
                 </span>
                 <span className="rounded-full bg-accent-success/15 px-2.5 py-0.5 font-mono text-[10px] text-accent-success">
                   Local Engine
@@ -205,7 +205,7 @@ export const HomePage: React.FC = () => {
               <div className="overflow-hidden rounded-xl border border-line-subtle bg-[#0B0C14]">
                 <img
                   src={assetUrl('media/images/studio.png')}
-                  alt="VoxStudio desktop interface showing The Empty Chair two-speaker dialogue with Bella set to Crying, Michael set to Arrogant, 18 emotion controls, and individual WAV/MP3 export buttons"
+                  alt="FreeTextToSpeech desktop interface showing The Empty Chair two-speaker dialogue with Bella set to Crying, Michael set to Arrogant, 18 emotion controls, and individual WAV/MP3 export buttons"
                   className="block h-auto w-full"
                   loading="eager"
                   fetchPriority="high"
@@ -242,8 +242,8 @@ export const HomePage: React.FC = () => {
                 Hear what local voices sound like.
               </h2>
               <p className="mt-3 text-base text-ink-secondary">
-                Explore the two-speaker dialogue demo from the VoxStudio release, audition 8 starter voices, or compare
-                10 emotion profiles on the same sentence. All clips are pre-generated directly with VoxStudio.
+                Explore the two-speaker dialogue demo from the FreeTextToSpeech release, audition 8 starter voices, or compare
+                10 emotion profiles on the same sentence. All clips are pre-generated directly with FreeTextToSpeech.
               </p>
             </div>
             <Link to="/samples" className="btn-secondary shrink-0 !py-2.5 text-xs">
@@ -305,7 +305,7 @@ export const HomePage: React.FC = () => {
                 <div className="overflow-hidden rounded-2xl border border-line-strong bg-bg-secondary p-2 shadow-card">
                   <img
                     src={assetUrl('media/images/studio-home-models.png')}
-                    alt="VoxStudio Home screen showing local engine ready status and model recommendations for the user's PC"
+                    alt="FreeTextToSpeech Home screen showing local engine ready status and model recommendations for the user's PC"
                     loading="lazy"
                     className="w-full rounded-xl"
                   />
@@ -338,7 +338,7 @@ export const HomePage: React.FC = () => {
                   </div>
                   <p className="mt-5 rounded-xl border border-line-subtle bg-bg-primary/40 p-3.5 text-xs leading-relaxed text-ink-secondary">
                     Realism depends on the selected voice and installed engine. For expressive Kokoro lines (sad, angry,
-                    crying, arrogant, fearful, whispering), VoxStudio can use an installed Chatterbox Turbo model with a
+                    crying, arrogant, fearful, whispering), FreeTextToSpeech can use an installed Chatterbox Turbo model with a
                     synthetic preset reference. Choosing Crying does not guarantee audible sobs.
                   </p>
                 </div>
@@ -349,10 +349,10 @@ export const HomePage: React.FC = () => {
                   02 · Automatic Emotion Adjustment
                 </div>
                 <h3 className="mt-4 font-display text-2xl font-bold text-ink-primary sm:text-3xl">
-                  Pick the mood. VoxStudio handles the controls.
+                  Pick the mood. FreeTextToSpeech handles the controls.
                 </h3>
                 <p className="mt-4 text-[15px] leading-relaxed text-ink-secondary">
-                  Assign one of 18 delivery profiles beside any paragraph number. VoxStudio automatically adapts pacing,
+                  Assign one of 18 delivery profiles beside any paragraph number. FreeTextToSpeech automatically adapts pacing,
                   tone processing, and compatible engine settings—without overwriting the rest of your project.
                 </p>
               </div>
@@ -384,7 +384,7 @@ export const HomePage: React.FC = () => {
                 <div className="overflow-hidden rounded-2xl border border-line-strong bg-bg-secondary p-2 shadow-card">
                   <img
                     src={assetUrl('media/images/studio-paragraph-play.png')}
-                    alt="VoxStudio playing and exporting an individual paragraph while keeping other paragraphs unchanged"
+                    alt="FreeTextToSpeech playing and exporting an individual paragraph while keeping other paragraphs unchanged"
                     loading="lazy"
                     className="w-full rounded-xl"
                   />
@@ -497,7 +497,7 @@ export const HomePage: React.FC = () => {
               Create on your own terms.
             </h2>
             <p className="mt-4 text-base text-ink-secondary">
-              Compare running local narration in VoxStudio with recurring cloud voice subscriptions—and estimate what
+              Compare running local narration in FreeTextToSpeech with recurring cloud voice subscriptions—and estimate what
               monthly fees add up to over time.
             </p>
           </div>
@@ -518,7 +518,7 @@ export const HomePage: React.FC = () => {
                   Built in the open.
                 </h2>
                 <p className="mt-4 text-sm leading-relaxed text-ink-secondary sm:text-base">
-                  VoxStudio is independently developed under the MIT license. Inspect the code, verify release
+                  FreeTextToSpeech is independently developed under the MIT license. Inspect the code, verify release
                   checksums, report bugs, or contribute improvements on GitHub. Only genuine public GitHub metrics are
                   shown—never inflated numbers or fake active-user counts.
                 </p>
@@ -625,7 +625,7 @@ export const HomePage: React.FC = () => {
               Ready to create your next voice-over locally?
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-base text-ink-secondary">
-              Free, open source, and built for Windows 11 x64. Download VoxStudio 1.4.0 and keep full control of your
+              Free, open source, and built for Windows 11 x64. Download FreeTextToSpeech 1.4.1 and keep full control of your
               scripts and audio.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">

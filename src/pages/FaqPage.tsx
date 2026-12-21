@@ -25,8 +25,8 @@ export const FaqPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Frequently Asked Questions — VoxStudio & FREE"
-        description="Honest answers about VoxStudio pricing, offline usage, hardware requirements, voice cloning, commercial licensing, unsigned Windows builds, and privacy."
+        title="Frequently Asked Questions — FreeTextToSpeech & FREE"
+        description="Honest answers about FreeTextToSpeech pricing, offline usage, hardware requirements, voice cloning, commercial licensing, unsigned Windows builds, and privacy."
         path="/faq"
         structuredData={FAQ_SCHEMA}
       />
@@ -38,7 +38,7 @@ export const FaqPage: React.FC = () => {
             Frequently asked questions.
           </h1>
           <p className="mt-4 text-base text-ink-secondary">
-            Everything you need to know about running VoxStudio locally on Windows 11, based directly on verified
+            Everything you need to know about running FreeTextToSpeech locally on Windows 11, based directly on verified
             product functionality.
           </p>
         </div>
@@ -63,7 +63,7 @@ export const FaqPage: React.FC = () => {
               <ExternalLink className="h-3.5 w-3.5" />
             </a>
             <Link to="/download" className="btn-primary !py-2.5 text-xs">
-              Download VoxStudio
+              Download FreeTextToSpeech
             </Link>
           </div>
         </div>

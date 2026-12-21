@@ -1,4 +1,4 @@
-# Troubleshooting — VoxStudio Web
+# Troubleshooting — FreeTextToSpeech Web
 
 ## AI Voice download stalls or fails
 - Check your internet connection and verify `huggingface.co` is not blocked by a firewall or ad blocker.

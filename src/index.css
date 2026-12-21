@@ -170,3 +170,6 @@ input[type='range'].studio-slider::-moz-range-thumb {
   border: 2px solid #08090d;
   cursor: pointer;
 }
+
+/* The product name is a long unbroken word on small screens. */
+:where(h1, h2, h3, p, li, a, button) { overflow-wrap: anywhere; }

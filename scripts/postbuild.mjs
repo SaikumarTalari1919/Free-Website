@@ -8,37 +8,37 @@ const basePath = (process.env.VITE_BASE_PATH || '/Free-Website/').replace(/\/+$/
 const ROUTES = [
   {
     route: 'studio',
-    title: 'VoxStudio Web — Free Online Local AI Voice Generator | FREE',
+    title: 'FreeTextToSpeech Web — Free Online Local AI Voice Generator | FREE',
     description:
       'Generate free AI voice-overs directly in your browser on Android, iPhone, Mac, Windows, Linux, or ChromeOS. Zero download Instant Voice or local Kokoro-82M AI Voice with WAV export.',
   },
   {
-    route: 'voxstudio',
-    title: 'VoxStudio — Local AI Voice Studio for Windows 11 | FREE',
+    route: 'freetexttospeech',
+    title: 'FreeTextToSpeech — Local AI Voice Studio for Windows 11 | FREE',
     description:
-      'Explore VoxStudio 1.4.0: free open-source text-to-speech software for Windows with 28 starter voices, 18 emotions, paragraph editing, video narration, and authorized voice cloning.',
+      'Explore FreeTextToSpeech 1.4.1: free open-source text-to-speech software for Windows with 28 starter voices, 18 emotions, paragraph editing, video narration, and authorized voice cloning.',
   },
   {
     route: 'download',
-    title: 'Download VoxStudio 1.4.0 for Windows 11 x64 | FREE',
+    title: 'Download FreeTextToSpeech 1.4.1 for Windows 11 x64 | FREE',
     description:
-      'Download the official free and open-source VoxStudio Windows Installer or Portable edition with verified SHA-256 checksums.',
+      'Download the official free and open-source FreeTextToSpeech Windows Installer or Portable edition with verified SHA-256 checksums.',
   },
   {
     route: 'how-to-use',
-    title: 'How to Use VoxStudio — Step-by-Step Setup & Tutorials | FREE',
+    title: 'How to Use FreeTextToSpeech — Step-by-Step Setup & Tutorials | FREE',
     description:
-      'Learn how to install VoxStudio on Windows, generate AI voice-overs offline, direct multi-speaker dialogue, export WAV/MP3, and troubleshoot setup.',
+      'Learn how to install FreeTextToSpeech on Windows, generate AI voice-overs offline, direct multi-speaker dialogue, export WAV/MP3, and troubleshoot setup.',
   },
   {
     route: 'samples',
-    title: "Voice Samples — Hear VoxStudio's Local AI Voices | FREE",
+    title: "Voice Samples — Hear FreeTextToSpeech's Local AI Voices | FREE",
     description:
-      'Listen to pre-generated VoxStudio audio samples: The Empty Chair dialogue, 8 Kokoro-82M starter voices, and 10 emotion comparison clips.',
+      'Listen to pre-generated FreeTextToSpeech audio samples: The Empty Chair dialogue, 8 Kokoro-82M starter voices, and 10 emotion comparison clips.',
   },
   {
     route: 'models',
-    title: 'Model Comparison — Choose a Local TTS Model for VoxStudio | FREE',
+    title: 'Model Comparison — Choose a Local TTS Model for FreeTextToSpeech | FREE',
     description:
       'Compare Kokoro-82M, Chatterbox Turbo, Chatterbox Expressive, and Qwen3-TTS models by size, VRAM, licensing, and use case.',
   },
@@ -46,36 +46,36 @@ const ROUTES = [
     route: 'products',
     title: 'Products — Software by FREE',
     description:
-      'Explore independent open-source desktop software built by FREE, including VoxStudio 1.4.0 and upcoming projects like FreePlayer.',
+      'Explore independent open-source desktop software built by FREE, including FreeTextToSpeech 1.4.1 and upcoming projects like FreePlayer.',
   },
   {
     route: 'about',
     title: 'About FREE — Independent Open-Source Software',
     description:
-      'Learn about FREE, the independent developer identity behind VoxStudio and local-first creative software.',
+      'Learn about FREE, the independent developer identity behind FreeTextToSpeech and local-first creative software.',
   },
   {
     route: 'faq',
-    title: 'Frequently Asked Questions — VoxStudio & FREE',
+    title: 'Frequently Asked Questions — FreeTextToSpeech & FREE',
     description:
-      'Honest answers about VoxStudio pricing, offline usage, hardware requirements, voice cloning, commercial licensing, and privacy.',
+      'Honest answers about FreeTextToSpeech pricing, offline usage, hardware requirements, voice cloning, commercial licensing, and privacy.',
   },
   {
     route: 'privacy',
-    title: 'Privacy Policy — FREE & VoxStudio',
+    title: 'Privacy Policy — FREE & FreeTextToSpeech',
     description:
-      'Zero tracking cookies, local-only voice generation, and clear disclosure for optional cloud casting.',
+      'Optional usage analytics, local-only voice generation, and clear disclosure for optional cloud casting.',
   },
   {
     route: 'open-source',
-    title: 'Open Source & Contributing — FREE & VoxStudio',
+    title: 'Open Source & Contributing — FREE & FreeTextToSpeech',
     description:
-      'VoxStudio is independently developed under the MIT license. Explore repository data, commits, and contribution guidelines.',
+      'FreeTextToSpeech is independently developed under the MIT license. Explore repository data, commits, and contribution guidelines.',
   },
   {
     route: 'releases',
-    title: 'Release History — VoxStudio Changelog | FREE',
-    description: 'Official VoxStudio release notes and changelog history from v1.2 through v1.4.0.',
+    title: 'Release History — FreeTextToSpeech Changelog | FREE',
+    description: 'Official FreeTextToSpeech release notes and changelog history from v1.2 through v1.4.1.',
   },
 ];
 
@@ -148,3 +148,7 @@ fs.writeFileSync(path.join(distDir, '404.html'), spa404, 'utf-8');
 fs.writeFileSync(path.join(distDir, '.nojekyll'), '', 'utf-8');
 
 console.log(`Generated ${ROUTES.length} static route HTML files, 404.html, and .nojekyll in dist/`);
+
+// Keep previously shared overview links working after the rename.
+fs.mkdirSync(path.join(distDir, 'voxstudio'), {recursive:true});
+fs.copyFileSync(path.join(distDir, 'freetexttospeech/index.html'), path.join(distDir, 'voxstudio/index.html'));

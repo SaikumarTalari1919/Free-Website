@@ -13,18 +13,18 @@ import {
   Terminal,
 } from 'lucide-react';
 import { SeoHead } from '../components/SeoHead';
-import { VoxStudioMark } from '../components/BrandMark';
+import { FreeTextToSpeechMark } from '../components/BrandMark';
 import { Reveal } from '../components/Reveal';
 import { assetUrl, SITE_CONFIG } from '../config/site';
 import { EMOTION_PROFILES } from '../data/models';
 
-export const VoxStudioPage: React.FC = () => {
+export const FreeTextToSpeechPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="VoxStudio — Local AI Voice Studio for Windows 11"
-        description="Explore VoxStudio 1.4.0: free open-source text-to-speech software for Windows with 28 starter voices, 18 emotions, paragraph editing, video narration, and authorized voice cloning."
-        path="/voxstudio"
+        title="FreeTextToSpeech — Local AI Voice Studio for Windows 11"
+        description="Explore FreeTextToSpeech 1.4.1: free open-source text-to-speech software for Windows with 28 starter voices, 18 emotions, paragraph editing, video narration, and authorized voice cloning."
+        path="/freetexttospeech"
       />
 
       <section className="relative overflow-hidden bg-radial-hero pt-16 pb-16">
@@ -32,16 +32,16 @@ export const VoxStudioPage: React.FC = () => {
           <div className="flex flex-col items-start gap-6 lg:flex-row lg:items-center lg:justify-between">
             <div className="max-w-2xl">
               <div className="flex items-center gap-3">
-                <VoxStudioMark className="h-11 w-11" />
+                <FreeTextToSpeechMark className="h-11 w-11" />
                 <div>
                   <span className="font-mono text-xs uppercase tracking-[0.14em] text-accent-cyan">
-                    Flagship Product · v1.4.0
+                    Flagship Product · v1.4.1
                   </span>
                   <div className="text-xs text-ink-muted">Windows 11 x64 · MIT License</div>
                 </div>
               </div>
-              <h1 className="mt-5 font-display text-4xl font-bold tracking-tight text-ink-primary sm:text-5xl lg:text-6xl">
-                VoxStudio
+              <h1 className="mt-5 font-display text-[clamp(1.65rem,8vw,3.4rem)] font-bold tracking-tight text-ink-primary lg:text-[clamp(2rem,4.5vw,3.4rem)]">
+                FreeTextToSpeech
               </h1>
               <p className="mt-4 text-lg leading-relaxed text-ink-secondary">
                 Edit voice-overs one paragraph at a time on Windows. Assign two or more speakers, adjust delivery per
@@ -67,7 +67,7 @@ export const VoxStudioPage: React.FC = () => {
               <div className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink-muted">At a glance</div>
               <dl className="mt-4 space-y-3 text-sm">
                 {[
-                  ['Version', '1.4.0'],
+                  ['Version', '1.4.1'],
                   ['Platform', 'Windows 11 x64'],
                   ['Starter voices', '28 English (US & UK)'],
                   ['Emotion profiles', '18 per-paragraph tones'],
@@ -86,7 +86,7 @@ export const VoxStudioPage: React.FC = () => {
           <div className="mt-12 overflow-hidden rounded-2xl border border-line-strong bg-bg-secondary p-2 shadow-card">
             <img
               src={assetUrl('media/images/studio.png')}
-              alt="VoxStudio editor showing paragraph controls, emotion selection, and waveform bar"
+              alt="FreeTextToSpeech editor showing paragraph controls, emotion selection, and waveform bar"
               className="w-full rounded-xl"
             />
           </div>
@@ -167,7 +167,7 @@ export const VoxStudioPage: React.FC = () => {
       <section className="container-page py-12">
         <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-line-strong bg-bg-elevated/70 p-6 sm:p-8">
           <div>
-            <h2 className="font-display text-2xl font-bold text-ink-primary">Ready to try VoxStudio?</h2>
+            <h2 className="font-display text-2xl font-bold text-ink-primary">Ready to try FreeTextToSpeech?</h2>
             <p className="mt-1 text-sm text-ink-secondary">
               Check your PC fit in the model recommender or go straight to the Windows download page.
             </p>
@@ -177,7 +177,7 @@ export const VoxStudioPage: React.FC = () => {
               Compare models
             </Link>
             <Link to="/download" className="btn-primary">
-              Download v1.4.0
+              Download v1.4.1
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>

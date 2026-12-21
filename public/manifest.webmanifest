@@ -1,6 +1,6 @@
 {
-  "name": "VoxStudio — Local AI Voice Studio",
-  "short_name": "VoxStudio",
+  "name": "FreeTextToSpeech — Local AI Voice Studio",
+  "short_name": "FreeTextToSpeech",
   "description": "Free, open-source browser-based AI voice generation studio by FREE. Run Kokoro-82M locally in your browser or use Instant Voice with no download.",
   "start_url": "/Free-Website/studio/",
   "scope": "/Free-Website/",

@@ -17,7 +17,7 @@ export const NotFoundPage: React.FC = () => {
           Signal lost.
         </h1>
         <p className="mt-4 max-w-md text-base text-ink-secondary">
-          That page doesn’t exist or may have moved. Head back home or jump straight to the VoxStudio download.
+          That page doesn’t exist or may have moved. Head back home or jump straight to the FreeTextToSpeech download.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <Link to="/" className="btn-secondary">
@@ -26,7 +26,7 @@ export const NotFoundPage: React.FC = () => {
           </Link>
           <Link to="/download" className="btn-primary">
             <Download className="h-4 w-4" />
-            Download VoxStudio
+            Download FreeTextToSpeech
           </Link>
         </div>
       </section>

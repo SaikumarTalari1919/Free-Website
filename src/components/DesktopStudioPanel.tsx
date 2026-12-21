@@ -34,9 +34,9 @@ export const DesktopStudioPanel: React.FC<{ lightMode: boolean; osFamily: string
         <div className="flex flex-col items-start justify-between gap-5 lg:flex-row lg:items-center">
           <div className="max-w-2xl">
             <span className="font-mono text-xs uppercase tracking-[0.12em] text-accent-cyan">
-              Windows 11 x64 · v1.4.0 · MIT
+              Windows 11 x64 · v1.4.1 · MIT
             </span>
-            <h2 className="mt-2 font-display text-2xl font-bold sm:text-3xl">VoxStudio Desktop Studio</h2>
+            <h2 className="mt-2 font-display text-2xl font-bold sm:text-3xl">FreeTextToSpeech Desktop Studio</h2>
             <p className={`mt-2 text-sm leading-relaxed ${muted}`}>
               For extended narration, optional Chatterbox Turbo/Expressive and Qwen3-TTS models, authorized voice
               cloning, 18 emotion profiles, MP3 export, and narrated MP4 video mixing directly on Windows.
@@ -81,8 +81,8 @@ export const DesktopStudioPanel: React.FC<{ lightMode: boolean; osFamily: string
             <thead>
               <tr className={`border-b border-line-subtle font-mono text-[10px] uppercase tracking-wider ${muted}`}>
                 <th className="px-4 py-3">Capability</th>
-                <th className="px-4 py-3 text-accent-violet">VoxStudio Web</th>
-                <th className="px-4 py-3 text-accent-cyan">VoxStudio Desktop</th>
+                <th className="px-4 py-3 text-accent-violet">FreeTextToSpeech Web</th>
+                <th className="px-4 py-3 text-accent-cyan">FreeTextToSpeech Desktop</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-line-subtle">
@@ -117,7 +117,7 @@ export const DesktopStudioPanel: React.FC<{ lightMode: boolean; osFamily: string
         <div className="mb-3">
           <h3 className="font-display text-xl font-bold">Genuine Desktop Studio Demos</h3>
           <p className={`text-xs ${muted}`}>
-            Pre-generated using VoxStudio Desktop (Kokoro presets with Chatterbox Turbo for The Empty Chair, and
+            Pre-generated using FreeTextToSpeech Desktop (Kokoro presets with Chatterbox Turbo for The Empty Chair, and
             Kokoro-82M + local DSP tone for Heart emotion clips).
           </p>
         </div>

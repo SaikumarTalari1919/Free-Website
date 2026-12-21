@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Download, PlaySquare } from 'lucide-react';
 import { SeoHead } from '../components/SeoHead';
-import { VoxStudioMark } from '../components/BrandMark';
+import { FreeTextToSpeechMark } from '../components/BrandMark';
 import { PRODUCTS } from '../data/products';
 
 export const ProductsPage: React.FC = () => {
@@ -10,7 +10,7 @@ export const ProductsPage: React.FC = () => {
     <>
       <SeoHead
         title="Products — Software by FREE"
-        description="Explore independent open-source desktop software built by FREE, including VoxStudio 1.4.0 and upcoming projects like FreePlayer."
+        description="Explore independent open-source desktop software built by FREE, including FreeTextToSpeech 1.4.1 and upcoming projects like FreePlayer."
         path="/products"
       />
 
@@ -41,7 +41,7 @@ export const ProductsPage: React.FC = () => {
                 <div>
                   <div className="flex items-start justify-between gap-4">
                     {product.id === 'voxstudio' ? (
-                      <VoxStudioMark className="h-12 w-12" />
+                      <FreeTextToSpeechMark className="h-12 w-12" />
                     ) : (
                       <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-accent-cyan/30 bg-accent-cyan/10 text-accent-cyan">
                         <PlaySquare className="h-6 w-6" />

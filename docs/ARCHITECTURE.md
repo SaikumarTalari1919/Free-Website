@@ -1,8 +1,8 @@
-# Architecture — VoxStudio Web
+# Architecture — FreeTextToSpeech Web
 
 ## Overview
 
-VoxStudio Web is a 100% static React + TypeScript + Vite site designed for free hosting on GitHub Pages (or Cloudflare Pages) with **zero backend servers, zero paid APIs, and zero API keys**.
+FreeTextToSpeech Web is a 100% static React + TypeScript + Vite site designed for free hosting on GitHub Pages (or Cloudflare Pages) with **zero backend servers, zero paid APIs, and zero API keys**.
 
 ```
 src/

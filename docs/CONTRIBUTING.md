@@ -1,4 +1,4 @@
-# Contributing to VoxStudio Web
+# Contributing to FreeTextToSpeech Web
 
 Thanks for helping improve free, local, open-source voice tools!
 

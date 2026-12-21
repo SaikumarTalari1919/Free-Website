@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Monitor, Moon, Sparkles, Sun, Volume2 } from 'lucide-react';
 import { SeoHead } from '../components/SeoHead';
-import { VoxStudioMark } from '../components/BrandMark';
+import { FreeTextToSpeechMark } from '../components/BrandMark';
 import { InstallPwaButton } from '../components/InstallPwaButton';
 import { InstantVoicePanel } from '../components/InstantVoicePanel';
 import { AiVoiceStudioPanel } from '../components/AiVoiceStudioPanel';
@@ -42,7 +42,7 @@ export const StudioPage: React.FC = () => {
   return (
     <div className={surfaceClass}>
       <SeoHead
-        title="VoxStudio Web — Free Online Local AI Voice Generator"
+        title="FreeTextToSpeech Web — Free Online Local AI Voice Generator"
         description="Generate free AI voice-overs directly in your browser on Android, iPhone, Mac, Windows, Linux, or ChromeOS. Use Instant Voice with zero download or local Kokoro-82M AI Voice with WAV export."
         path="/studio"
       />
@@ -51,10 +51,10 @@ export const StudioPage: React.FC = () => {
         {/* Studio Header */}
         <div className="flex flex-col gap-5 border-b border-line-subtle pb-6 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex items-start gap-3.5">
-            <VoxStudioMark className="h-11 w-11 shrink-0" />
+            <FreeTextToSpeechMark className="h-11 w-11 shrink-0" />
             <div>
               <div className="flex flex-wrap items-center gap-2">
-                <h1 className="font-display text-2xl font-bold tracking-tight sm:text-3xl">VoxStudio Web</h1>
+                <h1 className="font-display text-xl font-bold tracking-tight sm:text-3xl">FreeTextToSpeech Web</h1>
                 <span className="rounded-full bg-accent-success/15 px-2.5 py-0.5 font-mono text-[10px] font-semibold text-accent-success">
                   Free · No API Key
                 </span>

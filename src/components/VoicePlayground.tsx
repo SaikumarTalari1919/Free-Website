@@ -227,7 +227,7 @@ export const VoicePlayground: React.FC<{ compact?: boolean }> = ({ compact = fal
                 <span className="font-mono text-[11px] text-ink-muted">16.9s dialogue</span>
               </div>
               <p className="text-xs leading-relaxed text-ink-secondary">
-                Genuine two-character demo synthesized locally in VoxStudio from Kokoro starter presets with Chatterbox
+                Genuine two-character demo synthesized locally in FreeTextToSpeech from Kokoro starter presets with Chatterbox
                 Turbo.
               </p>
 
@@ -458,7 +458,7 @@ export const VoicePlayground: React.FC<{ compact?: boolean }> = ({ compact = fal
               Static demo clips. Live voice generation runs locally inside the Windows app.
             </p>
             <Link to="/download" className="btn-secondary !px-4 !py-2 !text-xs">
-              Create your own voice-over in VoxStudio
+              Create your own voice-over in FreeTextToSpeech
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>

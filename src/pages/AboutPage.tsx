@@ -10,7 +10,7 @@ export const AboutPage: React.FC = () => {
     <>
       <SeoHead
         title="About FREE — Independent Open-Source Software"
-        description="Learn about FREE, the independent developer identity behind VoxStudio and local-first creative software."
+        description="Learn about FREE, the independent developer identity behind FreeTextToSpeech and local-first creative software."
         path="/about"
       />
 
@@ -90,14 +90,14 @@ export const AboutPage: React.FC = () => {
               open-source engines in a clean interface anyone can install and use without touching a command line.
             </p>
             <p>
-              VoxStudio is the first public release under FREE, and it continues to improve alongside community testing
+              FreeTextToSpeech is the first public release under FREE, and it continues to improve alongside community testing
               and honest feedback on GitHub.
             </p>
           </div>
 
           <div className="mt-8 flex flex-wrap gap-3 border-t border-line-subtle pt-6">
-            <Link to="/voxstudio" className="btn-primary !py-2.5 text-sm">
-              Explore VoxStudio
+            <Link to="/freetexttospeech" className="btn-primary !py-2.5 text-sm">
+              Explore FreeTextToSpeech
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link to="/open-source" className="btn-secondary !py-2.5 text-sm">

@@ -18,18 +18,18 @@ export interface ProductItem {
 export const PRODUCTS: ProductItem[] = [
   {
     id: 'voxstudio',
-    name: 'VoxStudio',
+    name: 'FreeTextToSpeech',
     tagline: 'Local AI voice-over studio for Windows.',
     category: 'AI Voice Studio',
     status: 'available',
     statusLabel: 'Available',
     platform: 'Windows 11 x64',
     license: 'MIT',
-    version: '1.4.0',
+    version: '1.4.1',
     description:
       'Generate voice-overs, assign multiple speakers, direct emotions paragraph by paragraph, narrate videos, and export WAV or MP3 locally on your PC. No subscription or API key needed for local narration.',
     primaryAction: { label: 'Download', to: '/download' },
-    secondaryAction: { label: 'Learn More', to: '/voxstudio' },
+    secondaryAction: { label: 'Learn More', to: '/freetexttospeech' },
     highlights: [
       '28 English starter voices (Kokoro-82M)',
       '18 emotion delivery profiles',

@@ -1,6 +1,6 @@
 # Browser Compatibility
 
-VoxStudio Web uses **capability detection** (WebGPU adapter check, WebAssembly, `crossOriginIsolated`, `deviceMemory`, storage estimate, and Web Speech API) rather than relying solely on browser names.
+FreeTextToSpeech Web uses **capability detection** (WebGPU adapter check, WebAssembly, `crossOriginIsolated`, `deviceMemory`, storage estimate, and Web Speech API) rather than relying solely on browser names.
 
 | Platform / Browser | Instant Voice (Web Speech API) | AI Voice (Kokoro-82M WASM q8) | AI Voice (WebGPU fp32) | WAV Export | PWA Install |
 | --- | --- | --- | --- | --- | --- |

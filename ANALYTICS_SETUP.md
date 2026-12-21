@@ -1,6 +1,6 @@
 # Analytics Setup & Private Dashboard Guide (Free GA4)
 
-VoxStudio Web uses the **free standard tier of Google Analytics 4** with strict opt-in consent in [src/utils/analytics.ts](./src/utils/analytics.ts).
+FreeTextToSpeech Web uses the **free standard tier of Google Analytics 4** with strict opt-in consent in [src/utils/analytics.ts](./src/utils/analytics.ts).
 
 - When `VITE_GA_MEASUREMENT_ID` is **not** configured, analytics is completely disabled and `gtag.js` never loads.
 - Never insert a fake Measurement ID.
@@ -8,7 +8,7 @@ VoxStudio Web uses the **free standard tier of Google Analytics 4** with strict 
 ## 1. Create the GA4 Property & Stream
 
 1. Open [Google Analytics](https://analytics.google.com/) and sign in.
-2. Click **Admin → Create → Property**, name it `VoxStudio Web`, and finish setup (standard free tier).
+2. Click **Admin → Create → Property**, name it `FreeTextToSpeech Web`, and finish setup (standard free tier).
 3. Under **Data Streams**, create a **Web** stream for `https://saikumartalari1919.github.io/Free-Website/`.
 4. Copy the real **Measurement ID** (`G-XXXXXXXXXX`).
 5. Under **Data Settings → Data Collection**, keep Google Signals and ad personalization **off**.

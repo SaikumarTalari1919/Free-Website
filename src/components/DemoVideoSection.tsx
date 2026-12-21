@@ -19,10 +19,10 @@ export const DemoVideoSection: React.FC = () => {
       <div className="mx-auto max-w-2xl text-center">
         <span className="eyebrow">Real 50-second walkthrough</span>
         <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink-primary sm:text-4xl lg:text-5xl">
-          See VoxStudio in action.
+          See FreeTextToSpeech in action.
         </h2>
         <p className="mt-4 text-base text-ink-secondary">
-          Watch the real desktop workflow from the VoxStudio 1.4.0 release—choosing voices, adjusting delivery per
+          Recorded before the name change, this demo shows the desktop workflow—choosing voices, adjusting delivery per
           paragraph, and exporting narration locally.
         </p>
       </div>
@@ -46,7 +46,7 @@ export const DemoVideoSection: React.FC = () => {
             <>
               <img
                 src={assetUrl('media/images/demo-poster.jpg')}
-                alt="Preview frame from the VoxStudio 1.4 demonstration video showing the desktop editor"
+                alt="Preview frame from the FreeTextToSpeech 1.4 demonstration video showing the desktop editor"
                 loading="lazy"
                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.015]"
               />
@@ -58,7 +58,7 @@ export const DemoVideoSection: React.FC = () => {
                   setPlayingInline(true);
                   trackEvent('desktop_demo_played', { voice_mode: 'desktop', source_location: 'demo_video_section' });
                 }}
-                aria-label="Play VoxStudio 1.4 demonstration video"
+                aria-label="Play FreeTextToSpeech 1.4 demonstration video"
                 className="absolute left-1/2 top-1/2 flex h-20 w-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/25 bg-accent-purple/90 text-white shadow-glow transition-all duration-200 hover:scale-105 hover:bg-accent-purple focus-visible:outline-accent-cyan"
               >
                 <Play className="ml-1 h-8 w-8 fill-current" />
@@ -67,7 +67,7 @@ export const DemoVideoSection: React.FC = () => {
               <div className="absolute inset-x-0 bottom-0 flex flex-wrap items-center justify-between gap-3 p-5 sm:p-6">
                 <div>
                   <p className="font-display text-sm font-semibold text-ink-primary sm:text-base">
-                    VoxStudio 1.4.0 Desktop Demo
+                    FreeTextToSpeech Desktop Demo
                   </p>
                   <p className="font-mono text-[11px] text-ink-secondary">1080p · 50s · ~2.4 MB MP4</p>
                 </div>
@@ -103,7 +103,7 @@ export const DemoVideoSection: React.FC = () => {
         <div
           role="dialog"
           aria-modal="true"
-          aria-label="VoxStudio 1.4 Demonstration Video"
+          aria-label="FreeTextToSpeech 1.4 Demonstration Video"
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-md"
           onClick={() => setModalOpen(false)}
         >
@@ -113,7 +113,7 @@ export const DemoVideoSection: React.FC = () => {
           >
             <div className="flex items-center justify-between border-b border-line-subtle px-5 py-3">
               <span className="font-display text-sm font-semibold text-ink-primary">
-                VoxStudio 1.4.0 Demonstration Video
+                FreeTextToSpeech Demonstration Video
               </span>
               <button
                 type="button"

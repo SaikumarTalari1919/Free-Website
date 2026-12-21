@@ -31,7 +31,7 @@ export const FreeLogo: React.FC<{ className?: string; showWordmark?: boolean }> 
   </span>
 );
 
-export const VoxStudioMark: React.FC<{ className?: string }> = ({ className = 'h-9 w-9' }) => (
+export const FreeTextToSpeechMark: React.FC<{ className?: string }> = ({ className = 'h-9 w-9' }) => (
   <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
     <defs>
       <linearGradient id="vxMarkGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">

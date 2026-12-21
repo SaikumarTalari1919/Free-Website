@@ -1,4 +1,4 @@
-# Test Report — Free-Website & VoxStudio Web
+# Test Report — Free-Website & FreeTextToSpeech Web
 
 **Audit date:** December 21, 2026  
 **Environment:** Windows 11 x64, Node.js `v24.18.0`, Vite `6.4.6` production preview (`http://127.0.0.1:4173/Free-Website/`), Chromium webview QA + headless Microsoft Edge Lighthouse `13.9.1`.
@@ -34,7 +34,7 @@
 Tested with `onnx-community/Kokoro-82M-v1.0-ONNX` (`WASM · q8 · 1t`, cached locally at `~89 MB` browser storage quota usage):
 
 - Explicit consent gate + model cache reuse (`"Model cached locally"` → `"Start Voice Studio (Cached)"`). — **VERIFIED**
-- Single-voice generation (`"Hello from VoxStudio Web."` → `0:02 · 24 kHz Mono WAV`). — **VERIFIED**
+- Single-voice generation (`"Hello from FreeTextToSpeech Web."` → `0:02 · 24 kHz Mono WAV`). — **VERIFIED**
 - **3-speaker conversation (`Bella → Michael → Bella`):**
   - P1 (`af_bella`): `"I waited for you all evening. You could have at least called."` → **`0:03`** (`Regenerate`, waveform, `Download WAV`)
   - P2 (`am_michael`): `"I was busy. I didn't think it was such a big deal."` → **`0:04`** (`Regenerate`, waveform, `Download WAV`)
@@ -62,4 +62,4 @@ Physical Android, iPhone, iPad, Mac (Safari/Chrome), Linux, ChromeOS, and Firefo
 
 ## Desktop Release Links (HTTP HEAD)
 
-All 6 official `VoxStudio v1.4.0` GitHub URLs returned `HTTP 200` (release tag, Setup `.exe`, Portable `.exe`, Demo `.mp4`, `Windows-SHA256.txt`, Issues). — **VERIFIED**
+All 6 official `FreeTextToSpeech v1.4.0` GitHub URLs returned `HTTP 200` (release tag, Setup `.exe`, Portable `.exe`, Demo `.mp4`, `Windows-SHA256.txt`, Issues). — **VERIFIED**

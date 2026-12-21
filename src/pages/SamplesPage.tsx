@@ -22,8 +22,8 @@ export const SamplesPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Voice Samples — Hear VoxStudio's Local AI Voices"
-        description="Listen to pre-generated VoxStudio audio samples: The Empty Chair two-speaker dialogue, 8 Kokoro-82M starter voices, and 10 emotion comparison clips."
+        title="Voice Samples — Hear FreeTextToSpeech's Local AI Voices"
+        description="Listen to pre-generated FreeTextToSpeech audio samples: The Empty Chair two-speaker dialogue, 8 Kokoro-82M starter voices, and 10 emotion comparison clips."
         path="/samples"
       />
 
@@ -35,7 +35,7 @@ export const SamplesPage: React.FC = () => {
               Voice samples & emotions.
             </h1>
             <p className="mt-4 text-base leading-relaxed text-ink-secondary">
-              Every clip below is a real pre-generated sample created with VoxStudio on Windows. No fake live synthesis,
+              Every clip below is a real pre-generated sample created with FreeTextToSpeech on Windows. No fake live synthesis,
               no studio post-production tricks—just honest audio you can play and download.
             </p>
           </div>
@@ -111,7 +111,7 @@ export const SamplesPage: React.FC = () => {
         <div className="mt-12 text-center">
           <Link to="/download" className="btn-primary">
             <Download className="h-4 w-4" />
-            Download VoxStudio to try all 28 voices
+            Download FreeTextToSpeech to try all 28 voices
           </Link>
         </div>
       </section>

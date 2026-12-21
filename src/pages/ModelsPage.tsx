@@ -9,7 +9,7 @@ export const ModelsPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Model Comparison — Choose a Local TTS Model for VoxStudio"
+        title="Model Comparison — Choose a Local TTS Model for FreeTextToSpeech"
         description="Compare Kokoro-82M, Chatterbox Turbo, Chatterbox Expressive, Qwen3-TTS 0.6B CustomVoice, Base, and 1.7B VoiceDesign by size, VRAM, licensing, and use case."
         path="/models"
       />
@@ -22,7 +22,7 @@ export const ModelsPage: React.FC = () => {
               Which model should I use?
             </h1>
             <p className="mt-4 text-base leading-relaxed text-ink-secondary">
-              VoxStudio starts with lightweight Kokoro-82M (~0.36 GB weights) and lets you add optional Chatterbox or
+              FreeTextToSpeech starts with lightweight Kokoro-82M (~0.36 GB weights) and lets you add optional Chatterbox or
               Qwen3-TTS engines on demand in Model Manager.
             </p>
           </div>
@@ -68,14 +68,14 @@ export const ModelsPage: React.FC = () => {
         <div className="mt-8 flex items-start gap-3 rounded-2xl border border-line-subtle bg-bg-secondary/70 p-5 text-xs leading-relaxed text-ink-secondary">
           <Info className="mt-0.5 h-4 w-4 shrink-0 text-accent-cyan" />
           <p>
-            <strong className="text-ink-primary">Note on Chatterbox Nano:</strong> In VoxStudio 1.4.0, new Chatterbox
+            <strong className="text-ink-primary">Note on Chatterbox Nano:</strong> In FreeTextToSpeech 1.4.1, new Chatterbox
             Nano installations are unavailable because the packaged Chatterbox version lacks Nano support.
           </p>
         </div>
 
         <div className="mt-10 flex flex-wrap gap-3">
           <Link to="/download" className="btn-primary">
-            Download VoxStudio 1.4.0
+            Download FreeTextToSpeech 1.4.1
             <ArrowRight className="h-4 w-4" />
           </Link>
           <Link to="/samples" className="btn-secondary">

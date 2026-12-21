@@ -6,7 +6,7 @@ import { Layout } from './components/Layout';
 
 const HomePage = lazy(() => import('./pages/HomePage').then((m) => ({ default: m.HomePage })));
 const StudioPage = lazy(() => import('./pages/StudioPage').then((m) => ({ default: m.StudioPage })));
-const VoxStudioPage = lazy(() => import('./pages/VoxStudioPage').then((m) => ({ default: m.VoxStudioPage })));
+const FreeTextToSpeechPage = lazy(() => import('./pages/FreeTextToSpeechPage').then((m) => ({ default: m.FreeTextToSpeechPage })));
 const DownloadPage = lazy(() => import('./pages/DownloadPage').then((m) => ({ default: m.DownloadPage })));
 const HowToUsePage = lazy(() => import('./pages/HowToUsePage').then((m) => ({ default: m.HowToUsePage })));
 const SamplesPage = lazy(() => import('./pages/SamplesPage').then((m) => ({ default: m.SamplesPage })));
@@ -44,7 +44,8 @@ export const App: React.FC = () => {
               <Routes>
                 <Route path="/" element={<HomePage />} />
                 <Route path="/studio" element={<StudioPage />} />
-                <Route path="/voxstudio" element={<VoxStudioPage />} />
+                <Route path="/voxstudio" element={<FreeTextToSpeechPage />} />
+                <Route path="/freetexttospeech" element={<FreeTextToSpeechPage />} />
                 <Route path="/download" element={<DownloadPage />} />
                 <Route path="/how-to-use" element={<HowToUsePage />} />
                 <Route path="/samples" element={<SamplesPage />} />

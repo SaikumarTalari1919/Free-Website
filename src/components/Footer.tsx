@@ -27,15 +27,15 @@ export const Footer: React.FC = () => {
                 GitHub Profile
                 <ExternalLink className="h-3 w-3 text-ink-muted" />
               </a>
-              <span className="chip">No tracking cookies</span>
+              <span className="chip">Opt-in analytics</span>
             </div>
           </div>
 
           <div>
             <h3 className="font-mono text-xs uppercase tracking-[0.12em] text-ink-muted">Product</h3>
             <ul className="mt-4 space-y-2.5 text-sm text-ink-secondary">
-              <li><Link to="/studio" className="font-medium text-accent-cyan hover:text-ink-primary">VoxStudio Web Studio</Link></li>
-              <li><Link to="/voxstudio" className="hover:text-ink-primary">VoxStudio Overview</Link></li>
+              <li><Link to="/studio" className="font-medium text-accent-cyan hover:text-ink-primary">FreeTextToSpeech Web Studio</Link></li>
+              <li><Link to="/freetexttospeech" className="hover:text-ink-primary">FreeTextToSpeech Overview</Link></li>
               <li><Link to="/download" className="hover:text-ink-primary">Download for Windows</Link></li>
               <li><Link to="/samples" className="hover:text-ink-primary">Voice Samples</Link></li>
               <li><Link to="/models" className="hover:text-ink-primary">Model Comparison</Link></li>
@@ -65,7 +65,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <a href={SITE_CONFIG.voxstudio.fallbackReleaseUrl} target="_blank" rel="noopener noreferrer" className="hover:text-ink-primary">
-                  Latest Release (v1.4.0)
+                  Latest Release (v1.4.1)
                 </a>
               </li>
               <li>
@@ -85,7 +85,7 @@ export const Footer: React.FC = () => {
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-line-subtle pt-8 text-xs text-ink-muted sm:flex-row sm:items-center">
           <p>© {new Date().getFullYear()} {SITE_CONFIG.brandName}. Original code licensed under MIT.</p>
           <p>
-            Static website · Zero analytics · Zero API keys required · Built for local creative tools.
+            Static website · Opt-in analytics · Zero API keys required · Built for local creative tools.
           </p>
         </div>
       </div>

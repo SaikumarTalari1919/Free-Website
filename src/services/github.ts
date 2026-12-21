@@ -47,29 +47,29 @@ export interface LiveGitHubData {
   contributors: GitHubContributor[];
 }
 
-const CACHE_KEY = 'free_website_github_cache_v1';
+const CACHE_KEY = 'free_website_github_cache_v2';
 const CACHE_TTL_MS = 1000 * 60 * 20; // 20 minutes
 
 export const FALLBACK_RELEASE: GitHubRelease = {
   tag_name: SITE_CONFIG.voxstudio.fallbackTag,
-  name: `VoxStudio ${SITE_CONFIG.voxstudio.fallbackVersion}`,
+  name: `FreeTextToSpeech ${SITE_CONFIG.voxstudio.fallbackVersion}`,
   published_at: SITE_CONFIG.voxstudio.fallbackPublishedAt,
   html_url: SITE_CONFIG.voxstudio.fallbackReleaseUrl,
   assets: [
     {
-      name: 'VoxStudio-1.4.0-x64-Setup.exe',
+      name: 'FreeTextToSpeech-1.4.1-x64-Setup.exe',
       size: SITE_CONFIG.voxstudio.fallbackInstallerSizeBytes,
       download_count: 0,
       browser_download_url: SITE_CONFIG.voxstudio.fallbackInstallerUrl,
     },
     {
-      name: 'VoxStudio-1.4.0-x64-Portable.exe',
+      name: 'FreeTextToSpeech-1.4.1-x64-Portable.exe',
       size: SITE_CONFIG.voxstudio.fallbackPortableSizeBytes,
       download_count: 0,
       browser_download_url: SITE_CONFIG.voxstudio.fallbackPortableUrl,
     },
     {
-      name: 'VoxStudio-1.4-Demo.mp4',
+      name: 'FreeTextToSpeech-1.4-Demo.mp4',
       size: 2410043,
       download_count: 0,
       browser_download_url: SITE_CONFIG.voxstudio.fallbackDemoUrl,

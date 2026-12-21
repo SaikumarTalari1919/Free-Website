@@ -92,14 +92,14 @@ export const InstallPwaButton: React.FC<{ className?: string; variant?: 'button'
         }
       >
         <Download className="h-3.5 w-3.5" />
-        <span>Install VoxStudio</span>
+        <span>Install FreeTextToSpeech</span>
       </button>
 
       {showInstructions && (
         <div
           role="dialog"
           aria-modal="true"
-          aria-label="Install VoxStudio Web App"
+          aria-label="Install FreeTextToSpeech Web App"
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-md"
           onClick={() => setShowInstructions(false)}
         >
@@ -109,7 +109,7 @@ export const InstallPwaButton: React.FC<{ className?: string; variant?: 'button'
           >
             <div className="flex items-start justify-between gap-4">
               <div>
-                <h2 className="font-display text-xl font-bold text-ink-primary">Install VoxStudio Web App</h2>
+                <h2 className="font-display text-xl font-bold text-ink-primary">Install FreeTextToSpeech Web App</h2>
                 <p className="mt-1 text-xs text-ink-secondary">
                   Add the progressive web app (PWA) for quick access and offline use after model caching. This is an
                   installed web app—not a native macOS or mobile store app.
@@ -155,18 +155,18 @@ export const InstallPwaButton: React.FC<{ className?: string; variant?: 'button'
             <div className="mt-4 rounded-xl border border-line-subtle bg-bg-primary/70 p-4 text-sm text-ink-secondary">
               {platformTab === 'android' && (
                 <ol className="list-decimal space-y-2 pl-5">
-                  <li>Open VoxStudio Web in Chrome or Edge on Android.</li>
+                  <li>Open FreeTextToSpeech Web in Chrome or Edge on Android.</li>
                   <li>Tap the browser menu (three dots) in the top-right corner.</li>
                   <li>
                     Select <strong className="text-ink-primary">Install app</strong> or{' '}
                     <strong className="text-ink-primary">Add to Home screen</strong>.
                   </li>
-                  <li>Launch VoxStudio from your home screen or app drawer.</li>
+                  <li>Launch FreeTextToSpeech from your home screen or app drawer.</li>
                 </ol>
               )}
               {platformTab === 'ios' && (
                 <ol className="list-decimal space-y-2 pl-5">
-                  <li>Open VoxStudio Web in Safari on iPhone or iPad.</li>
+                  <li>Open FreeTextToSpeech Web in Safari on iPhone or iPad.</li>
                   <li>
                     Tap the <strong className="text-ink-primary">Share</strong> button (square with arrow pointing up).
                   </li>
@@ -178,12 +178,12 @@ export const InstallPwaButton: React.FC<{ className?: string; variant?: 'button'
               )}
               {platformTab === 'mac' && (
                 <ol className="list-decimal space-y-2 pl-5">
-                  <li>Open VoxStudio Web in Safari on macOS (Sonoma or newer).</li>
+                  <li>Open FreeTextToSpeech Web in Safari on macOS (Sonoma or newer).</li>
                   <li>
                     In the menu bar, choose <strong className="text-ink-primary">File → Add to Dock…</strong>
                   </li>
                   <li>
-                    Confirm the name <strong className="text-ink-primary">VoxStudio</strong> and click Add.
+                    Confirm the name <strong className="text-ink-primary">FreeTextToSpeech</strong> and click Add.
                   </li>
                   <li className="text-xs text-ink-muted">
                     Note: There is no native macOS installer; this creates a standalone Safari web app in your Dock.
