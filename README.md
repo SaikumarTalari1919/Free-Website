@@ -1,9 +1,6 @@
 # FREE — Official Website
 
 
-**Previously known as VoxStudio. The project has been renamed to FreeTextToSpeech. Existing screenshots and demonstration videos may still display the original branding.**
-
-
 Static, zero-backend product website for **FREE** and its flagship local AI voice studio, **FreeTextToSpeech**.
 
 - Live target URL: `https://saikumartalari1919.github.io/Free-Website/`
